@@ -1,0 +1,1001 @@
+ShipmentID,Origin,Destination,Pickup_Date,Delivery_Date,Delivery_Status,Distance_KM,Shipment_Mode,Weight_KG,Cost_USD,Customer_Segment,Delay_Reason,Delivery_Time_Days
+SHP00001,San Antonio,Detroit,2025-01-12,2025-01-14,Delivered,2142,Air,5.83,257.38,Business,None,2
+SHP00002,Portland,Los Angeles,2025-08-27,2025-08-30,Delivered,1691,Ground,6.86,157.1,Retail,None,3
+SHP00003,Boston,Miami,2025-02-18,2025-02-23,Delivered,2133,Freight,0.95,108.04,Retail,None,5
+SHP00004,Austin,Jacksonville,2025-02-11,2025-02-14,Delivered,1763,Ground,28.47,188.46,Retail,None,3
+SHP00005,San Diego,Minneapolis,2025-06-15,2025-06-20,Delivered,2604,Ground,19.59,227.7,Retail,None,5
+SHP00006,San Antonio,Portland,2025-03-23,2025-03-30,Delivered,3176,Freight,2.07,188.12,Retail,None,7
+SHP00007,Minneapolis,Philadelphia,2025-10-18,2025-10-21,Delivered,1869,Ground,1.56,145.7,Business,None,3
+SHP00008,Austin,New York,2025-06-07,2025-06-13,Delayed,2864,Ground,1.72,235.63,Business,Operational,6
+SHP00009,Austin,Miami,2025-08-04,2025-08-06,Delivered,1956,Air,15.62,289.15,Government,None,2
+SHP00010,Houston,Austin,2025-06-07,2025-06-08,Delivered,285,Ground,17.0,49.1,Business,None,1
+SHP00011,San Diego,Detroit,2025-05-14,2025-05-20,Delivered,3362,Ground,4.12,256.32,Business,None,6
+SHP00012,Chicago,Miami,2025-03-08,2025-03-12,Delivered,2378,Ground,13.8,217.14,Business,None,4
+SHP00013,Los Angeles,San Antonio,2025-12-02,2025-12-06,Delivered,2488,Ground,10.33,188.19,Business,None,4
+SHP00014,Jacksonville,Miami,2025-01-07,2025-01-08,Delivered,599,Air,6.6,98.45,Business,None,1
+SHP00015,Philadelphia,Portland,2025-01-14,2025-01-21,Delivered,4566,Ground,20.59,364.3,Government,None,7
+SHP00016,Los Angeles,Dallas,2025-03-14,2025-03-18,Delivered,2280,Ground,3.24,150.07,Business,None,4
+SHP00017,New York,Miami,2025-06-12,2025-06-19,Delayed,1849,Ground,23.94,181.8,Business,Weather,7
+SHP00018,Jacksonville,Portland,2025-03-07,2025-03-14,Delivered,4494,Freight,4.86,240.0,Government,None,7
+SHP00019,Jacksonville,San Diego,2025-12-13,2025-12-20,Delivered,4193,Ground,41.03,355.77,Government,None,7
+SHP00020,Miami,San Antonio,2025-05-10,2025-05-15,Delivered,2214,Freight,3.84,147.32,Business,None,5
+SHP00021,San Jose,New York,2025-07-25,2025-08-01,Delivered,4411,Freight,6.69,221.72,Business,None,7
+SHP00022,Atlanta,Seattle,2025-10-03,2025-10-10,Delivered,4423,Ground,9.49,337.53,Retail,None,7
+SHP00023,Boston,Minneapolis,2025-09-13,2025-09-17,Delivered,2133,Ground,9.44,196.78,Retail,None,4
+SHP00024,Boston,Minneapolis,2025-09-23,2025-09-25,Delivered,2274,Air,13.7,287.07,Retail,None,2
+SHP00025,Minneapolis,Miami,2025-01-25,2025-01-30,In Transit,2911,Ground,3.03,223.81,Retail,None,5
+SHP00026,Jacksonville,Seattle,2025-10-08,2025-10-15,Delivered,4695,Ground,8.74,361.65,Retail,None,7
+SHP00027,Portland,Atlanta,2025-09-10,2025-09-16,Delivered,3757,Ground,10.15,264.56,Business,None,6
+SHP00028,Chicago,San Diego,2025-11-06,2025-11-11,Delivered,3043,Ground,5.76,238.5,Retail,None,5
+SHP00029,Phoenix,Minneapolis,2025-10-16,2025-10-22,In Transit,2660,Freight,12.72,177.05,Business,None,6
+SHP00030,Minneapolis,Detroit,2025-06-13,2025-06-17,Delayed,966,Freight,2.87,75.48,Retail,Operational,4
+SHP00031,San Antonio,New York,2025-04-05,2025-04-13,Delayed,3294,Ground,6.84,248.92,Retail,Weather,8
+SHP00032,Dallas,Denver,2025-09-27,2025-09-29,Delivered,1261,Ground,4.76,94.93,Business,None,2
+SHP00033,San Antonio,Minneapolis,2025-11-17,2025-11-19,Delivered,1940,Air,6.86,257.68,Business,None,2
+SHP00034,Detroit,Boston,2025-04-20,2025-04-21,Delivered,1058,Air,30.88,203.79,Business,None,1
+SHP00035,Houston,Detroit,2025-12-02,2025-12-06,Delivered,1962,Ground,31.39,178.38,Business,None,4
+SHP00036,Denver,Los Angeles,2025-11-06,2025-11-07,Delivered,1711,Air,26.57,259.74,Retail,None,1
+SHP00037,Detroit,Miami,2025-08-26,2025-08-28,Delivered,2147,Air,6.09,265.91,Business,None,2
+SHP00038,Dallas,Detroit,2025-01-25,2025-01-30,Delivered,1848,Freight,19.52,109.93,Retail,None,5
+SHP00039,Los Angeles,Philadelphia,2025-05-21,2025-05-31,Delayed,4337,Ground,9.93,323.04,Business,Operational,10
+SHP00040,Portland,Minneapolis,2025-04-27,2025-05-01,Delivered,2489,Ground,9.38,191.44,Retail,None,4
+SHP00041,Boston,Houston,2025-01-25,2025-01-27,Delivered,3025,Air,8.45,378.01,Retail,None,2
+SHP00042,San Antonio,New York,2025-03-20,2025-03-25,Delivered,2755,Ground,40.23,232.14,Retail,None,5
+SHP00043,Jacksonville,San Diego,2025-03-09,2025-03-12,Delivered,4230,Air,28.82,552.27,Business,None,3
+SHP00044,San Diego,San Antonio,2025-06-22,2025-06-27,Delivered,2071,Freight,17.0,155.0,Government,None,5
+SHP00045,Boston,Chicago,2025-01-12,2025-01-15,Delivered,1562,Ground,7.81,109.32,Business,None,3
+SHP00046,Chicago,San Jose,2025-10-15,2025-10-22,In Transit,3456,Ground,9.33,241.53,Business,Customs,7
+SHP00047,Denver,San Jose,2025-05-08,2025-05-11,Delivered,1731,Ground,14.17,172.56,Business,None,3
+SHP00048,Miami,Minneapolis,2025-04-06,2025-04-08,Delivered,3164,Air,5.79,359.76,Business,None,2
+SHP00049,Houston,Denver,2025-04-02,2025-04-05,In Transit,1677,Ground,20.04,192.23,Government,None,3
+SHP00050,Detroit,Los Angeles,2025-05-21,2025-05-27,Delivered,3415,Ground,4.12,230.91,Business,None,6
+SHP00051,San Diego,New York,2025-01-31,2025-02-07,Delivered,4695,Ground,12.59,352.67,Retail,None,7
+SHP00052,Houston,Detroit,2025-11-30,2025-12-03,Delayed,1936,Air,1.29,226.9,Retail,Customs,3
+SHP00053,Los Angeles,San Antonio,2025-01-20,2025-01-24,Delivered,2045,Ground,5.65,158.91,Business,None,4
+SHP00054,Philadelphia,San Diego,2025-05-26,2025-06-02,Delivered,4926,Ground,52.77,424.12,Retail,None,7
+SHP00055,San Jose,New York,2025-11-12,2025-11-19,Delivered,5100,Freight,21.78,306.05,Business,None,7
+SHP00056,Houston,Chicago,2025-06-09,2025-06-15,Delayed,1963,Ground,33.29,189.75,Business,Customs,6
+SHP00057,Detroit,San Diego,2025-12-15,2025-12-21,Delivered,3705,Ground,5.12,261.43,Business,None,6
+SHP00058,Jacksonville,Boston,2025-02-12,2025-02-15,Delivered,1937,Ground,9.86,172.11,Government,None,3
+SHP00059,Los Angeles,Phoenix,2025-09-11,2025-09-12,In Transit,627,Ground,26.83,100.05,Government,None,1
+SHP00060,San Jose,Chicago,2025-05-10,2025-05-16,Delivered,3288,Ground,15.46,260.06,Business,None,6
+SHP00061,Houston,Minneapolis,2025-03-01,2025-03-05,Delivered,2144,Ground,13.91,186.03,Business,None,4
+SHP00062,Denver,New York,2025-05-31,2025-06-05,Delivered,2983,Ground,36.09,273.99,Retail,None,5
+SHP00063,Atlanta,Boston,2025-10-14,2025-10-19,Delivered,1893,Freight,3.73,107.65,Business,None,5
+SHP00064,Boston,San Diego,2025-01-05,2025-01-12,Delivered,5093,Ground,7.72,378.09,Retail,None,7
+SHP00065,San Diego,Los Angeles,2025-09-23,2025-09-24,Delivered,196,Freight,2.03,25.0,Retail,None,1
+SHP00066,Denver,Chicago,2025-12-11,2025-12-14,Delivered,1739,Ground,3.56,147.5,Business,None,3
+SHP00067,San Diego,Denver,2025-05-10,2025-05-14,Delivered,1634,Freight,22.49,117.9,Retail,None,4
+SHP00068,Atlanta,Denver,2025-09-24,2025-09-28,Delivered,2159,Ground,4.14,174.53,Business,None,4
+SHP00069,Seattle,Austin,2025-06-27,2025-07-03,Delivered,3582,Ground,16.86,275.29,Government,None,6
+SHP00070,Detroit,Atlanta,2025-09-10,2025-09-13,Delivered,1141,Freight,36.96,115.56,Government,None,3
+SHP00071,Boston,Houston,2025-02-25,2025-02-27,Delivered,2817,Air,7.76,326.11,Business,None,2
+SHP00072,Seattle,Portland,2025-03-24,2025-03-25,Delivered,280,Freight,14.04,42.63,Business,None,1
+SHP00073,Dallas,Phoenix,2025-04-09,2025-04-12,Delivered,1850,Ground,16.98,174.64,Government,None,3
+SHP00074,Boston,Denver,2025-05-29,2025-06-02,Delayed,3090,Air,3.2,362.01,Government,Customs,4
+SHP00075,Seattle,Atlanta,2025-11-25,2025-12-04,Delayed,4397,Ground,5.34,323.24,Business,Weather,9
+SHP00076,New York,Detroit,2025-06-05,2025-06-07,Delivered,852,Freight,3.85,84.41,Retail,None,2
+SHP00077,San Antonio,San Jose,2025-07-09,2025-07-11,Delivered,2909,Air,5.72,355.18,Business,None,2
+SHP00078,Dallas,San Antonio,2025-09-20,2025-09-21,Delivered,501,Ground,16.59,80.9,Business,None,1
+SHP00079,New York,Minneapolis,2025-03-21,2025-03-24,Delivered,1840,Ground,5.44,155.09,Retail,None,3
+SHP00080,Jacksonville,Atlanta,2025-09-09,2025-09-10,Delivered,519,Ground,8.76,71.07,Business,None,1
+SHP00081,San Diego,Minneapolis,2025-04-07,2025-04-12,Delivered,3075,Ground,3.72,248.82,Government,None,5
+SHP00082,Austin,Houston,2025-09-17,2025-09-18,Delivered,274,Air,25.6,101.02,Business,None,1
+SHP00083,Minneapolis,Detroit,2025-09-17,2025-09-18,Delivered,1076,Air,5.68,156.95,Retail,None,1
+SHP00084,Miami,Los Angeles,2025-04-13,2025-04-20,Delivered,4086,Ground,32.93,339.93,Business,None,7
+SHP00085,San Diego,New York,2025-02-09,2025-02-16,In Transit,4935,Ground,9.5,358.33,Business,None,7
+SHP00086,Chicago,Boston,2025-09-30,2025-10-04,Delivered,1677,Freight,2.73,103.46,Retail,None,4
+SHP00087,Chicago,Phoenix,2025-04-11,2025-04-14,Delayed,2983,Air,7.8,358.51,Business,Weather,3
+SHP00088,New York,Portland,2025-12-25,2026-01-03,Delayed,4252,Ground,3.66,298.57,Business,Operational,9
+SHP00089,Phoenix,Austin,2025-11-04,2025-11-07,Delayed,1675,Air,14.89,242.0,Business,Customs,3
+SHP00090,San Jose,Los Angeles,2025-08-09,2025-08-10,Delivered,590,Air,7.23,94.84,Business,None,1
+SHP00091,San Antonio,Chicago,2025-11-04,2025-11-07,Delivered,1929,Ground,10.37,160.67,Retail,None,3
+SHP00092,Dallas,Jacksonville,2025-05-04,2025-05-07,In Transit,1699,Ground,6.59,155.39,Business,None,3
+SHP00093,San Antonio,Portland,2025-08-19,2025-08-24,Delivered,2930,Ground,5.63,223.12,Retail,None,5
+SHP00094,Dallas,Phoenix,2025-06-27,2025-07-01,Delivered,1760,Freight,3.94,128.7,Business,None,4
+SHP00095,San Diego,Phoenix,2025-03-04,2025-03-05,Delivered,571,Ground,18.37,71.41,Business,None,1
+SHP00096,Jacksonville,Philadelphia,2025-04-26,2025-04-29,Delivered,1300,Freight,7.79,76.45,Business,None,3
+SHP00097,Los Angeles,Dallas,2025-07-10,2025-07-18,Delayed,2431,Freight,6.91,144.15,Business,Customs,8
+SHP00098,New York,Los Angeles,2025-03-03,2025-03-10,Delivered,4592,Ground,7.63,303.4,Business,None,7
+SHP00099,Atlanta,Jacksonville,2025-09-13,2025-09-14,Delivered,486,Ground,5.07,65.51,Retail,None,1
+SHP00100,Phoenix,Chicago,2025-01-07,2025-01-13,Delayed,3019,Ground,6.93,216.83,Retail,Weather,6
+SHP00101,Chicago,Portland,2025-06-04,2025-06-07,Delivered,3635,Air,10.75,425.97,Business,None,3
+SHP00102,Jacksonville,Miami,2025-04-02,2025-04-03,Delivered,622,Ground,3.75,70.77,Business,None,1
+SHP00103,San Diego,San Jose,2025-01-14,2025-01-15,Delivered,719,Air,4.24,104.26,Business,None,1
+SHP00104,Chicago,Denver,2025-08-17,2025-08-22,Delayed,1830,Ground,29.12,172.01,Business,Operational,5
+SHP00105,New York,Miami,2025-03-27,2025-04-04,Delayed,2062,Ground,6.63,139.4,Business,Weather,8
+SHP00106,Chicago,Detroit,2025-05-13,2025-05-14,Delivered,429,Air,5.65,90.5,Business,None,1
+SHP00107,Phoenix,Minneapolis,2025-07-02,2025-07-06,Delayed,2413,Air,2.88,291.19,Business,Operational,4
+SHP00108,Boston,Miami,2025-03-03,2025-03-09,Delivered,2391,Freight,18.6,180.74,Business,None,6
+SHP00109,Denver,Dallas,2025-08-07,2025-08-09,Delivered,1270,Ground,3.68,98.99,Business,None,2
+SHP00110,Chicago,San Diego,2025-09-03,2025-09-07,Delayed,3233,Air,8.91,368.09,Business,Operational,4
+SHP00111,New York,Los Angeles,2025-08-18,2025-08-25,Delivered,4729,Ground,2.11,351.25,Business,None,7
+SHP00112,Phoenix,Seattle,2025-03-20,2025-03-24,Delivered,2295,Ground,18.09,192.32,Business,None,4
+SHP00113,Denver,San Antonio,2025-05-29,2025-06-03,Delayed,1473,Ground,24.54,154.6,Business,Weather,5
+SHP00114,San Antonio,Dallas,2025-05-18,2025-05-20,Delivered,500,Freight,13.62,72.7,Business,None,2
+SHP00115,Dallas,Austin,2025-11-10,2025-11-11,Delivered,373,Ground,2.45,48.21,Business,None,1
+SHP00116,Boston,Denver,2025-03-06,2025-03-12,Delivered,3307,Ground,18.41,265.82,Business,None,6
+SHP00117,Boston,Houston,2025-01-13,2025-01-18,Delivered,2997,Ground,4.47,227.37,Business,None,5
+SHP00118,San Jose,Seattle,2025-08-01,2025-08-05,Delivered,1371,Freight,3.34,69.65,Business,None,4
+SHP00119,Seattle,Los Angeles,2025-08-30,2025-09-01,Delivered,1851,Air,6.51,243.83,Business,None,2
+SHP00120,Minneapolis,Phoenix,2025-08-01,2025-08-03,Delivered,2575,Air,6.41,322.55,Business,None,2
+SHP00121,San Antonio,Austin,2025-06-30,2025-07-01,Delivered,138,Air,5.88,50.38,Retail,None,1
+SHP00122,Miami,Philadelphia,2025-12-04,2025-12-08,Delivered,2138,Ground,26.65,176.84,Business,None,4
+SHP00123,Portland,Detroit,2025-06-22,2025-06-28,Delivered,3366,Ground,49.9,307.3,Business,None,6
+SHP00124,Houston,San Jose,2025-06-09,2025-06-17,Delayed,2719,Ground,2.82,220.82,Retail,Operational,8
+SHP00125,Phoenix,Houston,2025-06-13,2025-06-18,Delivered,1975,Freight,5.03,115.44,Business,None,5
+SHP00126,San Antonio,Dallas,2025-07-07,2025-07-08,Delivered,457,Ground,10.19,73.53,Business,None,1
+SHP00127,Seattle,Philadelphia,2025-07-10,2025-07-16,Delayed,4240,Air,6.49,489.16,Retail,Operational,6
+SHP00128,Boston,Los Angeles,2025-11-04,2025-11-11,Delivered,4703,Ground,12.67,359.83,Retail,None,7
+SHP00129,Austin,Miami,2025-09-13,2025-09-18,Delayed,1996,Ground,19.66,171.34,Business,Operational,5
+SHP00130,Houston,Phoenix,2025-07-02,2025-07-06,Delayed,1726,Ground,17.06,155.56,Business,Weather,4
+SHP00131,Seattle,Philadelphia,2025-04-27,2025-05-04,Delivered,4938,Ground,15.15,375.72,Business,None,7
+SHP00132,San Antonio,Jacksonville,2025-10-09,2025-10-13,In Transit,1796,Freight,36.97,128.67,Business,None,4
+SHP00133,Minneapolis,San Jose,2025-07-15,2025-07-21,Delayed,3116,Ground,2.34,233.22,Retail,Customs,6
+SHP00134,Los Angeles,Philadelphia,2025-02-03,2025-02-10,Delivered,4768,Ground,31.76,348.25,Business,None,7
+SHP00135,San Jose,San Diego,2025-02-21,2025-02-23,Delivered,859,Ground,6.35,74.45,Business,None,2
+SHP00136,Seattle,Los Angeles,2025-04-22,2025-04-26,Delayed,1634,Ground,17.59,155.51,Government,Operational,4
+SHP00137,Philadelphia,Jacksonville,2025-09-09,2025-09-10,Delivered,1548,Air,3.76,204.65,Government,None,1
+SHP00138,Jacksonville,Seattle,2025-03-23,2025-03-30,Delivered,4663,Ground,4.17,343.18,Business,None,7
+SHP00139,Jacksonville,San Antonio,2025-08-20,2025-08-22,Delivered,1963,Air,15.84,248.34,Retail,None,2
+SHP00140,Portland,San Jose,2025-08-15,2025-08-18,Delivered,1104,Freight,1.75,86.38,Business,None,3
+SHP00141,Austin,Seattle,2025-08-21,2025-08-23,Delivered,3574,Air,20.93,437.55,Retail,None,2
+SHP00142,San Antonio,Miami,2025-08-09,2025-08-13,Delivered,2093,Ground,26.34,198.94,Business,None,4
+SHP00143,New York,Denver,2025-02-11,2025-02-16,In Transit,3230,Ground,10.5,235.02,Business,None,5
+SHP00144,New York,Los Angeles,2025-01-21,2025-01-28,Delivered,4653,Freight,10.18,256.84,Business,None,7
+SHP00145,Portland,Austin,2025-02-11,2025-02-13,Delivered,3431,Air,4.44,384.73,Business,None,2
+SHP00146,Seattle,New York,2025-04-23,2025-04-27,Delayed,5016,Air,16.01,596.82,Business,Customs,4
+SHP00147,Dallas,Minneapolis,2025-04-15,2025-04-16,Delivered,1530,Air,12.13,207.01,Retail,None,1
+SHP00148,Chicago,Houston,2025-07-11,2025-07-13,In Transit,1969,Air,4.12,243.65,Retail,None,2
+SHP00149,San Antonio,Minneapolis,2025-01-17,2025-01-22,Delayed,1919,Air,6.47,237.56,Business,Customs,5
+SHP00150,Philadelphia,Austin,2025-04-30,2025-05-05,Delayed,2426,Ground,7.88,172.0,Business,Weather,5
+SHP00151,San Diego,Austin,2025-05-09,2025-05-11,Delivered,1972,Air,6.46,246.79,Business,None,2
+SHP00152,Dallas,Houston,2025-05-10,2025-05-11,Delivered,411,Air,2.83,45.03,Retail,None,1
+SHP00153,Phoenix,Miami,2025-03-01,2025-03-09,Delayed,3848,Ground,16.35,287.31,Government,Weather,8
+SHP00154,New York,San Antonio,2025-02-17,2025-02-22,Delivered,2716,Ground,7.34,204.86,Government,None,5
+SHP00155,Minneapolis,San Diego,2025-01-29,2025-02-02,Delivered,2590,Ground,9.14,197.8,Retail,None,4
+SHP00156,San Jose,Chicago,2025-04-07,2025-04-13,Delivered,3798,Ground,5.52,260.67,Business,None,6
+SHP00157,Jacksonville,Los Angeles,2025-01-10,2025-01-17,Delivered,4331,Freight,13.52,268.83,Business,None,7
+SHP00158,Boston,Phoenix,2025-08-30,2025-09-02,Delivered,4626,Air,10.69,560.04,Retail,None,3
+SHP00159,Dallas,New York,2025-11-10,2025-11-17,Delivered,2804,Freight,25.3,210.59,Government,None,7
+SHP00160,Portland,Houston,2025-08-20,2025-08-26,Delivered,3615,Ground,13.58,292.25,Business,None,6
+SHP00161,Miami,Boston,2025-10-04,2025-10-06,Delivered,2179,Air,7.6,263.83,Business,None,2
+SHP00162,Miami,Portland,2025-10-11,2025-10-18,In Transit,5006,Freight,4.81,274.69,Retail,None,7
+SHP00163,Portland,Minneapolis,2025-07-22,2025-07-24,Delivered,2819,Air,18.84,359.05,Business,None,2
+SHP00164,Jacksonville,Chicago,2025-09-04,2025-09-05,Delivered,1558,Air,7.1,224.13,Business,None,1
+SHP00165,San Antonio,Portland,2025-10-17,2025-10-25,Delayed,3379,Ground,7.8,253.53,Retail,Operational,8
+SHP00166,Los Angeles,Austin,2025-09-21,2025-09-26,Delayed,2082,Ground,7.8,181.95,Business,Weather,5
+SHP00167,Chicago,Miami,2025-08-02,2025-08-06,Delivered,2160,Ground,6.41,184.51,Business,None,4
+SHP00168,Miami,Seattle,2025-07-19,2025-07-22,Delivered,5219,Air,7.91,599.91,Retail,None,3
+SHP00169,Phoenix,Austin,2025-03-20,2025-03-23,Delivered,1688,Ground,46.4,172.68,Retail,None,3
+SHP00170,Miami,Los Angeles,2025-12-09,2025-12-16,Delivered,4489,Ground,3.7,323.93,Government,None,7
+SHP00171,Miami,Dallas,2025-12-10,2025-12-14,Delivered,2188,Ground,4.52,171.42,Business,None,4
+SHP00172,Miami,Los Angeles,2025-06-22,2025-07-02,Delayed,3952,Ground,29.27,337.12,Business,Customs,10
+SHP00173,Los Angeles,Dallas,2025-03-10,2025-03-15,Delayed,2142,Air,6.56,262.31,Retail,Operational,5
+SHP00174,Los Angeles,Dallas,2025-03-28,2025-03-30,Delivered,2524,Air,6.15,287.85,Business,None,2
+SHP00175,Phoenix,San Diego,2025-04-11,2025-04-13,Delivered,587,Freight,21.75,76.95,Business,None,2
+SHP00176,New York,Miami,2025-01-08,2025-01-11,Delivered,1895,Ground,2.7,144.64,Retail,None,3
+SHP00177,New York,Austin,2025-11-29,2025-12-06,Delivered,3065,Freight,18.14,160.16,Business,None,7
+SHP00178,Minneapolis,San Diego,2025-07-19,2025-07-24,Delivered,2736,Ground,9.38,217.14,Business,None,5
+SHP00179,Los Angeles,San Jose,2025-03-28,2025-03-29,Delivered,575,Ground,13.4,77.53,Business,None,1
+SHP00180,Jacksonville,San Antonio,2025-02-12,2025-02-15,Delivered,1765,Ground,13.19,142.05,Business,None,3
+SHP00181,Philadelphia,Chicago,2025-04-19,2025-04-22,Delivered,1311,Ground,5.29,108.72,Business,None,3
+SHP00182,Houston,Chicago,2025-06-01,2025-06-03,Delivered,1844,Air,22.05,274.96,Business,None,2
+SHP00183,Austin,Detroit,2025-01-17,2025-01-23,Delayed,2067,Ground,5.65,166.88,Retail,Customs,6
+SHP00184,Miami,Phoenix,2025-05-13,2025-05-21,Delayed,4031,Ground,12.78,286.97,Government,Weather,8
+SHP00185,Philadelphia,Jacksonville,2025-05-28,2025-06-02,In Transit,1404,Freight,25.84,126.31,Business,Operational,5
+SHP00186,Phoenix,Jacksonville,2025-10-04,2025-10-09,Delivered,3237,Ground,29.14,293.47,Business,None,5
+SHP00187,Portland,Minneapolis,2025-08-20,2025-08-22,Delivered,2492,Air,7.19,295.27,Business,None,2
+SHP00188,Los Angeles,Philadelphia,2025-11-10,2025-11-13,Delivered,4291,Air,13.38,487.62,Business,None,3
+SHP00189,Philadelphia,Los Angeles,2025-08-16,2025-08-21,Delayed,4057,Air,6.65,478.37,Retail,Operational,5
+SHP00190,Austin,Jacksonville,2025-05-19,2025-05-22,Delivered,1845,Ground,75.81,230.94,Retail,None,3
+SHP00191,Atlanta,Minneapolis,2025-07-30,2025-08-02,Delivered,1842,Ground,17.52,169.46,Retail,None,3
+SHP00192,Atlanta,Phoenix,2025-01-28,2025-02-04,Delivered,3035,Freight,9.69,207.97,Business,None,7
+SHP00193,New York,Jacksonville,2025-02-20,2025-02-21,Delivered,1486,Air,11.77,185.18,Business,None,1
+SHP00194,Dallas,Miami,2025-09-18,2025-09-21,Delivered,1891,Ground,12.76,150.62,Business,None,3
+SHP00195,Philadelphia,Miami,2025-09-18,2025-09-21,Delivered,1816,Ground,13.08,153.16,Business,None,3
+SHP00196,Atlanta,San Jose,2025-12-16,2025-12-23,Delivered,3917,Ground,7.36,306.42,Retail,None,7
+SHP00197,Chicago,Miami,2025-12-18,2025-12-22,Delivered,2377,Ground,6.45,227.69,Government,None,4
+SHP00198,Portland,Boston,2025-01-08,2025-01-15,In Transit,4472,Ground,7.93,332.37,Business,None,7
+SHP00199,Houston,Jacksonville,2025-11-16,2025-11-20,Delayed,1624,Ground,3.43,110.3,Retail,Weather,4
+SHP00200,Minneapolis,Atlanta,2025-05-18,2025-05-20,Delivered,1851,Air,16.62,250.65,Business,None,2
+SHP00201,Chicago,Minneapolis,2025-02-07,2025-02-11,In Transit,664,Ground,4.57,56.79,Business,Operational,4
+SHP00202,Minneapolis,San Diego,2025-04-21,2025-04-23,Delivered,3093,Air,3.67,366.51,Retail,None,2
+SHP00203,Portland,Miami,2025-08-08,2025-08-15,Delivered,5175,Ground,8.92,383.02,Business,None,7
+SHP00204,San Antonio,Phoenix,2025-12-03,2025-12-06,Delivered,1648,Ground,8.08,125.07,Business,None,3
+SHP00205,Portland,Atlanta,2025-08-11,2025-08-18,Delivered,4124,Ground,11.16,299.94,Retail,None,7
+SHP00206,Dallas,Philadelphia,2025-05-16,2025-05-22,Delivered,2434,Freight,5.57,142.26,Retail,None,6
+SHP00207,New York,San Diego,2025-09-13,2025-09-20,Delivered,4332,Freight,6.46,243.21,Business,None,7
+SHP00208,San Diego,Detroit,2025-12-26,2026-01-01,Delivered,3566,Ground,16.25,278.11,Business,None,6
+SHP00209,San Antonio,Jacksonville,2025-11-25,2025-11-28,In Transit,1824,Ground,15.43,159.68,Retail,None,3
+SHP00210,Detroit,Boston,2025-02-18,2025-02-23,Delayed,1172,Ground,14.9,128.88,Retail,Customs,5
+SHP00211,San Diego,Dallas,2025-10-19,2025-10-23,Delivered,2054,Ground,9.29,161.99,Retail,None,4
+SHP00212,New York,Seattle,2025-11-20,2025-11-27,Delivered,4945,Freight,10.42,275.0,Business,None,7
+SHP00213,Austin,Boston,2025-03-19,2025-03-25,Delivered,3354,Ground,10.98,241.28,Government,None,6
+SHP00214,Detroit,San Jose,2025-04-15,2025-04-22,Delivered,3834,Freight,5.17,216.33,Business,None,7
+SHP00215,San Jose,Atlanta,2025-06-18,2025-06-25,Delivered,3698,Freight,31.59,238.8,Retail,None,7
+SHP00216,Chicago,San Antonio,2025-08-05,2025-08-09,Delivered,2153,Ground,27.99,177.1,Business,None,4
+SHP00217,San Antonio,Miami,2025-04-29,2025-05-01,Delivered,2320,Air,17.73,304.0,Retail,None,2
+SHP00218,Atlanta,San Antonio,2025-07-09,2025-07-10,Delivered,1745,Air,6.28,232.46,Business,None,1
+SHP00219,Atlanta,Denver,2025-09-12,2025-09-17,Delivered,2177,Freight,14.27,148.83,Business,None,5
+SHP00220,Portland,Boston,2025-09-23,2025-09-26,In Transit,4690,Air,20.73,575.75,Business,None,3
+SHP00221,Miami,San Antonio,2025-05-29,2025-06-03,Delivered,1987,Freight,3.19,128.65,Business,None,5
+SHP00222,Los Angeles,Dallas,2025-06-13,2025-06-17,Delivered,2186,Ground,38.1,206.29,Retail,None,4
+SHP00223,New York,Minneapolis,2025-05-20,2025-05-24,Delivered,2038,Ground,2.06,147.78,Retail,None,4
+SHP00224,Atlanta,San Diego,2025-12-13,2025-12-20,Delivered,3732,Freight,16.43,239.11,Government,None,7
+SHP00225,Jacksonville,Detroit,2025-09-15,2025-09-18,Delivered,1606,Ground,31.04,174.5,Business,None,3
+SHP00226,Phoenix,Detroit,2025-09-26,2025-10-02,Delivered,3460,Ground,8.2,251.98,Retail,None,6
+SHP00227,Phoenix,Portland,2025-06-30,2025-07-03,Delivered,1935,Ground,7.94,134.36,Retail,None,3
+SHP00228,Dallas,San Antonio,2025-06-09,2025-06-11,Delayed,474,Ground,15.92,59.22,Business,Operational,2
+SHP00229,Dallas,Chicago,2025-12-17,2025-12-20,Delivered,1470,Ground,43.56,178.11,Business,None,3
+SHP00230,Chicago,Detroit,2025-10-15,2025-10-16,Delivered,490,Air,7.11,77.08,Retail,None,1
+SHP00231,Minneapolis,San Jose,2025-10-15,2025-10-22,Delivered,2705,Freight,4.65,163.81,Government,None,7
+SHP00232,Atlanta,San Antonio,2025-08-14,2025-08-19,Delivered,1820,Freight,6.3,132.35,Retail,None,5
+SHP00233,Atlanta,Miami,2025-01-11,2025-01-13,Delivered,1226,Ground,2.41,100.38,Business,None,2
+SHP00234,Chicago,Denver,2025-01-10,2025-01-13,Delivered,1600,Ground,19.36,151.78,Business,None,3
+SHP00235,Portland,Chicago,2025-09-28,2025-10-04,Delivered,3364,Ground,5.83,259.55,Business,None,6
+SHP00236,New York,Jacksonville,2025-09-30,2025-10-03,Delivered,1703,Ground,7.56,127.65,Retail,None,3
+SHP00237,Portland,Seattle,2025-07-02,2025-07-03,Delivered,279,Freight,19.55,37.83,Retail,None,1
+SHP00238,Austin,Los Angeles,2025-06-02,2025-06-04,Delivered,2517,Air,6.55,311.27,Business,None,2
+SHP00239,Miami,Chicago,2025-11-11,2025-11-13,Delivered,2465,Air,17.21,322.97,Retail,None,2
+SHP00240,San Diego,Phoenix,2025-11-30,2025-12-01,Delivered,556,Ground,3.73,59.12,Business,None,1
+SHP00241,Houston,Austin,2025-05-04,2025-05-05,Delivered,269,Ground,20.39,60.2,Government,None,1
+SHP00242,Philadelphia,San Diego,2025-04-24,2025-05-04,Delayed,4893,Ground,12.07,375.15,Business,Operational,10
+SHP00243,San Diego,Jacksonville,2025-10-05,2025-10-12,Delivered,4095,Ground,8.37,309.57,Business,None,7
+SHP00244,Portland,San Antonio,2025-08-01,2025-08-06,Delivered,2984,Ground,10.09,236.41,Business,None,5
+SHP00245,Chicago,Boston,2025-06-21,2025-06-24,Delivered,1448,Ground,3.02,132.06,Business,None,3
+SHP00246,Atlanta,Miami,2025-10-15,2025-10-16,Delivered,1162,Air,9.89,183.51,Business,None,1
+SHP00247,Chicago,Houston,2025-06-23,2025-06-26,Delivered,1944,Ground,8.0,184.52,Retail,None,3
+SHP00248,Detroit,Seattle,2025-04-23,2025-04-26,Delivered,3923,Air,3.09,439.15,Retail,None,3
+SHP00249,Denver,Detroit,2025-05-02,2025-05-04,In Transit,2264,Air,5.1,301.38,Retail,None,2
+SHP00250,Detroit,New York,2025-02-01,2025-02-03,Delivered,839,Ground,8.09,69.41,Business,None,2
+SHP00251,Los Angeles,Atlanta,2025-08-10,2025-08-12,Delivered,3464,Air,5.39,425.27,Business,None,2
+SHP00252,Chicago,Seattle,2025-04-29,2025-05-05,Delivered,3539,Ground,1.16,249.55,Business,None,6
+SHP00253,Atlanta,San Jose,2025-02-08,2025-02-12,Delayed,3719,Air,22.53,469.9,Retail,Weather,4
+SHP00254,Dallas,Jacksonville,2025-09-25,2025-10-02,Delayed,1633,Freight,8.0,107.34,Business,Operational,7
+SHP00255,Houston,Los Angeles,2025-08-21,2025-08-28,Delayed,2388,Freight,1.31,129.95,Government,Customs,7
+SHP00256,New York,Chicago,2025-01-18,2025-01-21,Delivered,1395,Ground,55.41,182.93,Retail,None,3
+SHP00257,Houston,San Jose,2025-05-29,2025-06-05,Delivered,3327,Freight,25.92,201.55,Business,None,7
+SHP00258,New York,Los Angeles,2025-05-29,2025-06-07,In Transit,4397,Ground,6.71,307.9,Business,Customs,9
+SHP00259,Denver,Seattle,2025-05-06,2025-05-09,In Transit,1918,Ground,4.41,150.69,Business,None,3
+SHP00260,Atlanta,Seattle,2025-10-29,2025-11-02,Delayed,4237,Air,12.71,522.18,Business,Operational,4
+SHP00261,Portland,Detroit,2025-12-26,2026-01-02,Delivered,4109,Ground,10.72,305.3,Retail,None,7
+SHP00262,San Diego,Chicago,2025-08-26,2025-08-31,Delivered,2999,Ground,14.31,248.83,Government,None,5
+SHP00263,San Antonio,Denver,2025-05-15,2025-05-18,Delivered,1517,Ground,4.42,113.75,Business,None,3
+SHP00264,Chicago,Portland,2025-05-31,2025-06-05,Delivered,3237,Ground,22.95,249.55,Retail,None,5
+SHP00265,Miami,Jacksonville,2025-08-24,2025-08-26,Delivered,669,Ground,6.03,73.78,Retail,None,2
+SHP00266,New York,Atlanta,2025-08-12,2025-08-15,Delivered,1403,Ground,16.1,152.4,Retail,None,3
+SHP00267,Atlanta,Jacksonville,2025-07-22,2025-07-24,In Transit,495,Freight,4.58,47.37,Business,None,2
+SHP00268,Jacksonville,Boston,2025-09-13,2025-09-17,Delivered,1979,Ground,85.71,270.91,Business,None,4
+SHP00269,Minneapolis,San Jose,2025-03-27,2025-04-04,Delayed,3140,Ground,16.3,267.65,Business,Customs,8
+SHP00270,Denver,San Antonio,2025-05-30,2025-06-04,Delayed,1357,Ground,100.0,236.84,Retail,Operational,5
+SHP00271,Philadelphia,Portland,2025-08-23,2025-08-30,Delivered,4897,Ground,18.24,369.88,Business,None,7
+SHP00272,Philadelphia,Phoenix,2025-12-11,2025-12-17,Delivered,3667,Ground,5.6,277.3,Business,None,6
+SHP00273,Seattle,New York,2025-01-22,2025-01-25,Delivered,4592,Air,18.26,562.56,Government,None,3
+SHP00274,Minneapolis,Miami,2025-12-14,2025-12-19,Delivered,2811,Ground,19.4,214.58,Retail,None,5
+SHP00275,San Diego,Chicago,2025-10-12,2025-10-14,Delivered,3427,Air,12.4,418.42,Retail,None,2
+SHP00276,Los Angeles,Seattle,2025-09-26,2025-09-29,Delivered,1766,Ground,15.42,155.13,Business,None,3
+SHP00277,New York,Denver,2025-09-15,2025-09-21,Delivered,3319,Ground,17.24,253.63,Business,None,6
+SHP00278,Boston,Detroit,2025-01-29,2025-01-31,Delivered,1213,Ground,3.88,101.69,Government,None,2
+SHP00279,New York,Houston,2025-08-01,2025-08-03,Delivered,2765,Air,3.65,308.4,Business,None,2
+SHP00280,Phoenix,Detroit,2025-10-10,2025-10-16,Delivered,3392,Ground,4.59,233.49,Business,None,6
+SHP00281,Atlanta,Phoenix,2025-02-19,2025-02-21,Delivered,3166,Air,10.06,381.87,Business,None,2
+SHP00282,Minneapolis,Atlanta,2025-04-05,2025-04-09,Delivered,1547,Freight,7.47,112.99,Business,None,4
+SHP00283,Houston,New York,2025-03-29,2025-04-04,In Transit,2621,Freight,3.94,150.67,Business,None,6
+SHP00284,Chicago,Denver,2025-02-13,2025-02-19,Delayed,1895,Freight,17.44,117.71,Retail,Weather,6
+SHP00285,Miami,Boston,2025-10-05,2025-10-11,Delayed,2190,Ground,11.48,169.18,Government,Weather,6
+SHP00286,Miami,Dallas,2025-06-20,2025-06-24,Delivered,2205,Ground,10.42,185.07,Government,None,4
+SHP00287,Jacksonville,Boston,2025-07-08,2025-07-10,Delivered,2118,Air,7.25,281.15,Business,None,2
+SHP00288,Denver,Miami,2025-12-19,2025-12-24,Delivered,2952,Ground,6.54,233.48,Business,None,5
+SHP00289,Philadelphia,Houston,2025-07-03,2025-07-08,In Transit,2632,Ground,4.41,215.32,Business,None,5
+SHP00290,Chicago,Jacksonville,2025-01-03,2025-01-06,Delivered,1623,Ground,19.96,138.74,Retail,None,3
+SHP00291,Dallas,Phoenix,2025-07-10,2025-07-14,Delivered,1701,Freight,4.96,107.03,Business,None,4
+SHP00292,Phoenix,Austin,2025-04-28,2025-04-30,Delayed,1497,Air,10.78,214.77,Retail,Customs,2
+SHP00293,Miami,Philadelphia,2025-01-19,2025-01-23,Delivered,1746,Freight,37.07,122.36,Retail,None,4
+SHP00294,Denver,San Antonio,2025-01-23,2025-01-26,Delivered,1571,Ground,6.8,122.77,Business,None,3
+SHP00295,Chicago,Denver,2025-01-30,2025-02-04,Delayed,1856,Ground,20.42,179.06,Business,Weather,5
+SHP00296,New York,Austin,2025-10-22,2025-10-24,In Transit,3029,Air,14.63,380.35,Government,None,2
+SHP00297,Portland,Seattle,2025-04-18,2025-04-19,Delivered,278,Air,11.76,61.67,Government,None,1
+SHP00298,New York,Los Angeles,2025-10-08,2025-10-15,Delivered,4231,Ground,13.01,300.05,Business,None,7
+SHP00299,Chicago,San Antonio,2025-05-08,2025-05-12,Delivered,2070,Ground,8.33,182.64,Business,None,4
+SHP00300,Detroit,Portland,2025-08-17,2025-08-19,Delivered,3511,Air,9.3,391.87,Government,None,2
+SHP00301,San Jose,Houston,2025-04-21,2025-04-27,In Transit,3306,Ground,5.66,254.75,Business,None,6
+SHP00302,Chicago,San Diego,2025-05-16,2025-05-23,Delivered,3510,Freight,9.35,199.54,Business,None,7
+SHP00303,San Diego,Portland,2025-12-28,2025-12-31,Delivered,1841,Ground,5.49,159.89,Business,None,3
+SHP00304,Denver,Minneapolis,2025-07-05,2025-07-09,Delivered,1447,Freight,21.22,96.84,Business,None,4
+SHP00305,Detroit,Seattle,2025-05-24,2025-05-30,Delivered,3291,Ground,2.13,272.93,Business,None,6
+SHP00306,Boston,Denver,2025-03-13,2025-03-22,Delayed,3506,Ground,13.58,275.89,Business,Operational,9
+SHP00307,Los Angeles,San Jose,2025-05-09,2025-05-11,Delayed,557,Ground,12.01,75.29,Business,Operational,2
+SHP00308,San Jose,Austin,2025-12-30,2026-01-04,Delivered,3009,Ground,11.12,224.79,Business,None,5
+SHP00309,Los Angeles,Dallas,2025-09-18,2025-09-21,Delayed,2224,Air,21.56,305.34,Government,Operational,3
+SHP00310,Miami,Chicago,2025-01-03,2025-01-07,Delivered,2361,Ground,7.08,183.46,Retail,None,4
+SHP00311,San Diego,Philadelphia,2025-04-14,2025-04-21,Delivered,4837,Ground,11.21,380.04,Retail,None,7
+SHP00312,New York,Phoenix,2025-08-12,2025-08-18,Delivered,3652,Ground,2.1,270.87,Retail,None,6
+SHP00313,Dallas,Phoenix,2025-11-16,2025-11-19,Delivered,1636,Ground,6.34,141.02,Business,None,3
+SHP00314,Austin,Boston,2025-12-28,2026-01-03,Delivered,3382,Ground,18.68,275.65,Business,None,6
+SHP00315,Atlanta,Miami,2025-12-20,2025-12-21,Delivered,1136,Air,2.89,152.17,Government,None,1
+SHP00316,San Antonio,Dallas,2025-01-10,2025-01-12,Delayed,454,Ground,10.34,42.64,Business,Operational,2
+SHP00317,San Jose,Chicago,2025-10-29,2025-11-06,Delayed,3268,Ground,5.07,268.41,Business,Weather,8
+SHP00318,Chicago,Portland,2025-08-19,2025-08-24,Delivered,3058,Ground,8.21,223.09,Retail,None,5
+SHP00319,Detroit,Miami,2025-08-07,2025-08-09,In Transit,2353,Air,5.34,281.48,Business,None,2
+SHP00320,Seattle,San Jose,2025-03-07,2025-03-11,Delayed,1364,Ground,3.13,130.2,Business,Weather,4
+SHP00321,San Antonio,Chicago,2025-04-22,2025-04-25,Delivered,1811,Ground,12.53,177.65,Government,None,3
+SHP00322,Houston,Detroit,2025-01-13,2025-01-17,Delivered,2039,Ground,8.65,174.57,Retail,None,4
+SHP00323,Seattle,Detroit,2025-03-27,2025-04-02,Delivered,3553,Ground,15.19,270.29,Business,None,6
+SHP00324,Portland,Miami,2025-08-22,2025-08-29,Delivered,4769,Ground,17.73,363.87,Government,None,7
+SHP00325,New York,Chicago,2025-03-31,2025-04-03,Delivered,1326,Freight,25.57,108.97,Retail,None,3
+SHP00326,San Diego,Chicago,2025-11-10,2025-11-16,Delayed,3157,Ground,10.11,245.25,Retail,Operational,6
+SHP00327,Denver,Philadelphia,2025-02-23,2025-02-28,Delivered,2878,Ground,26.53,230.43,Business,None,5
+SHP00328,Atlanta,Seattle,2025-01-12,2025-01-19,Delivered,4329,Ground,3.94,329.62,Business,None,7
+SHP00329,Denver,Boston,2025-07-28,2025-08-02,Delivered,3142,Ground,19.54,255.67,Retail,None,5
+SHP00330,Jacksonville,Dallas,2025-01-14,2025-01-17,Delivered,1766,Ground,13.34,143.76,Retail,None,3
+SHP00331,Minneapolis,Houston,2025-05-01,2025-05-05,Delivered,2030,Ground,11.0,161.36,Retail,None,4
+SHP00332,Boston,Denver,2025-01-20,2025-01-26,Delivered,3387,Ground,13.17,265.68,Business,None,6
+SHP00333,Los Angeles,Phoenix,2025-03-16,2025-03-17,Delivered,698,Air,3.99,83.13,Business,None,1
+SHP00334,Los Angeles,Austin,2025-08-31,2025-09-02,Delivered,2340,Air,3.26,286.09,Retail,None,2
+SHP00335,Minneapolis,Dallas,2025-08-11,2025-08-14,Delivered,1765,Ground,38.6,188.02,Business,None,3
+SHP00336,Miami,Chicago,2025-03-11,2025-03-15,In Transit,2337,Ground,7.82,202.87,Business,None,4
+SHP00337,Portland,Dallas,2025-11-08,2025-11-10,Delivered,3116,Air,7.72,370.99,Business,None,2
+SHP00338,San Jose,Chicago,2025-07-30,2025-08-06,In Transit,3719,Freight,3.54,198.55,Business,None,7
+SHP00339,Philadelphia,Los Angeles,2025-04-11,2025-04-18,Delivered,4618,Ground,2.56,317.98,Retail,None,7
+SHP00340,Boston,Jacksonville,2025-07-05,2025-07-10,Delivered,1838,Freight,8.37,113.42,Retail,None,5
+SHP00341,Austin,San Jose,2025-05-12,2025-05-18,Delivered,2597,Freight,6.75,152.7,Business,None,6
+SHP00342,Phoenix,Dallas,2025-04-21,2025-04-24,Delivered,1549,Ground,9.04,125.28,Business,None,3
+SHP00343,New York,Boston,2025-05-12,2025-05-14,Delayed,390,Air,9.72,81.99,Retail,Operational,2
+SHP00344,San Diego,Phoenix,2025-01-20,2025-01-22,Delayed,590,Air,74.89,251.34,Business,Operational,2
+SHP00345,Jacksonville,Austin,2025-01-24,2025-01-26,Delivered,1982,Air,6.77,248.35,Business,None,2
+SHP00346,Jacksonville,Los Angeles,2025-08-15,2025-08-22,Delivered,4142,Ground,34.57,335.35,Government,None,7
+SHP00347,Phoenix,Boston,2025-06-03,2025-06-06,Delivered,4316,Air,36.44,576.16,Business,None,3
+SHP00348,San Antonio,Philadelphia,2025-10-20,2025-10-24,Delivered,2580,Ground,17.13,208.99,Government,None,4
+SHP00349,Houston,San Diego,2025-08-18,2025-08-26,Delayed,2550,Ground,7.39,212.96,Business,Operational,8
+SHP00350,Philadelphia,Phoenix,2025-11-06,2025-11-13,Delivered,3998,Freight,2.84,233.28,Retail,None,7
+SHP00351,Seattle,Atlanta,2025-12-25,2025-12-28,Delivered,4549,Air,13.55,541.14,Business,None,3
+SHP00352,Portland,Detroit,2025-07-21,2025-07-24,Delayed,3508,Air,21.46,442.88,Government,Weather,3
+SHP00353,Boston,Philadelphia,2025-02-07,2025-02-08,Delivered,515,Air,39.87,148.08,Business,None,1
+SHP00354,Chicago,Phoenix,2025-09-17,2025-09-24,Delivered,2833,Freight,4.03,182.91,Business,None,7
+SHP00355,San Diego,Atlanta,2025-07-07,2025-07-13,Delivered,3679,Ground,7.34,266.54,Government,None,6
+SHP00356,Portland,Seattle,2025-02-26,2025-02-27,Delivered,279,Air,4.05,55.94,Business,None,1
+SHP00357,Atlanta,Phoenix,2025-01-20,2025-01-22,Delivered,3181,Air,5.27,375.32,Business,None,2
+SHP00358,Seattle,Miami,2025-09-30,2025-10-07,Delivered,4841,Ground,15.87,362.62,Business,None,7
+SHP00359,Detroit,San Diego,2025-04-29,2025-05-02,Delivered,3901,Air,5.07,464.73,Retail,None,3
+SHP00360,San Jose,Seattle,2025-03-12,2025-03-18,Delayed,1376,Freight,4.48,75.93,Business,Customs,6
+SHP00361,Minneapolis,Chicago,2025-01-04,2025-01-06,Delivered,727,Ground,17.77,108.34,Business,None,2
+SHP00362,Miami,San Diego,2025-08-09,2025-08-16,In Transit,4606,Ground,13.24,353.48,Retail,None,7
+SHP00363,Minneapolis,Los Angeles,2025-01-14,2025-01-21,In Transit,2764,Freight,12.15,166.71,Business,None,7
+SHP00364,Phoenix,San Diego,2025-01-03,2025-01-04,Delivered,538,Air,5.18,82.71,Government,None,1
+SHP00365,Dallas,Seattle,2025-08-04,2025-08-10,In Transit,3502,Ground,27.09,261.75,Government,None,6
+SHP00366,Jacksonville,Seattle,2025-08-17,2025-08-24,Delivered,4663,Freight,9.14,255.52,Retail,None,7
+SHP00367,New York,Philadelphia,2025-12-02,2025-12-05,Delayed,165,Ground,68.25,110.7,Retail,Operational,3
+SHP00368,New York,Minneapolis,2025-07-05,2025-07-08,Delivered,1784,Ground,10.35,151.88,Retail,None,3
+SHP00369,Boston,Atlanta,2025-02-24,2025-02-27,Delivered,1824,Ground,1.24,155.76,Business,None,3
+SHP00370,Los Angeles,San Diego,2025-09-11,2025-09-12,Delivered,225,Ground,1.2,56.31,Retail,None,1
+SHP00371,Atlanta,New York,2025-01-24,2025-01-25,Delivered,1545,Air,15.34,221.94,Business,None,1
+SHP00372,San Diego,Atlanta,2025-06-11,2025-06-17,Delivered,3446,Ground,27.26,287.23,Business,None,6
+SHP00373,Seattle,Dallas,2025-06-07,2025-06-13,Delivered,3328,Ground,4.64,241.45,Retail,None,6
+SHP00374,New York,Seattle,2025-03-23,2025-03-30,Delivered,4580,Freight,53.83,281.03,Business,None,7
+SHP00375,Atlanta,Austin,2025-06-08,2025-06-11,Delivered,1402,Ground,37.1,151.3,Retail,None,3
+SHP00376,San Antonio,Seattle,2025-07-07,2025-07-14,Delivered,3513,Freight,10.79,204.92,Business,None,7
+SHP00377,Phoenix,San Jose,2025-03-01,2025-03-03,Delivered,1208,Ground,14.28,127.41,Retail,None,2
+SHP00378,Chicago,Houston,2025-11-01,2025-11-03,Delivered,1944,Air,19.3,277.51,Business,None,2
+SHP00379,Jacksonville,Philadelphia,2025-11-15,2025-11-18,Delivered,1434,Ground,44.99,173.66,Retail,None,3
+SHP00380,Atlanta,San Antonio,2025-07-30,2025-07-31,Delivered,1571,Air,16.12,216.39,Retail,None,1
+SHP00381,Minneapolis,Phoenix,2025-06-01,2025-06-07,Delayed,2183,Ground,10.59,153.43,Retail,Weather,6
+SHP00382,Phoenix,Austin,2025-04-19,2025-04-23,In Transit,1613,Freight,15.98,90.2,Business,None,4
+SHP00383,Denver,Seattle,2025-03-17,2025-03-19,Delivered,1847,Air,14.25,228.71,Business,None,2
+SHP00384,Phoenix,Minneapolis,2025-01-30,2025-02-04,Delayed,2552,Ground,19.8,210.77,Business,Operational,5
+SHP00385,Boston,San Jose,2025-11-10,2025-11-19,Delayed,4907,Ground,2.38,363.7,Retail,Customs,9
+SHP00386,Miami,San Jose,2025-04-27,2025-05-04,Delivered,5301,Ground,11.8,402.41,Government,None,7
+SHP00387,Denver,Austin,2025-12-22,2025-12-25,Delivered,1603,Ground,13.35,150.88,Business,None,3
+SHP00388,Portland,San Antonio,2025-07-11,2025-07-20,Delayed,3333,Ground,8.48,246.49,Retail,Customs,9
+SHP00389,Phoenix,Detroit,2025-01-19,2025-01-22,In Transit,3482,Air,17.58,446.98,Retail,Weather,3
+SHP00390,Jacksonville,Houston,2025-06-22,2025-06-23,Delivered,1638,Air,46.2,291.61,Business,None,1
+SHP00391,Atlanta,Los Angeles,2025-08-16,2025-08-20,Delayed,3691,Air,10.15,448.23,Retail,Operational,4
+SHP00392,Atlanta,Denver,2025-12-16,2025-12-20,Delivered,2133,Ground,16.25,161.07,Retail,None,4
+SHP00393,San Antonio,Seattle,2025-07-02,2025-07-04,Delivered,3347,Air,35.35,447.19,Business,None,2
+SHP00394,Houston,Jacksonville,2025-04-23,2025-04-27,Delivered,1572,Freight,10.35,125.89,Business,None,4
+SHP00395,New York,San Antonio,2025-07-02,2025-07-07,Delivered,3222,Ground,4.24,237.16,Business,None,5
+SHP00396,Phoenix,Los Angeles,2025-05-26,2025-05-28,Delivered,672,Ground,15.23,72.32,Government,None,2
+SHP00397,San Jose,Seattle,2025-11-15,2025-11-18,Delivered,1456,Ground,1.39,129.05,Government,None,3
+SHP00398,Phoenix,Denver,2025-04-26,2025-04-28,Delivered,1148,Ground,1.28,109.34,Retail,None,2
+SHP00399,Houston,Miami,2025-04-23,2025-04-28,Delayed,1688,Freight,11.98,108.36,Business,Weather,5
+SHP00400,Los Angeles,Dallas,2025-09-08,2025-09-10,Delivered,2587,Air,1.23,300.69,Business,None,2
+SHP00401,Portland,Miami,2025-09-08,2025-09-11,Delivered,5145,Air,2.95,579.38,Business,None,3
+SHP00402,San Jose,San Diego,2025-10-30,2025-11-02,In Transit,769,Ground,6.53,41.86,Business,Weather,3
+SHP00403,Minneapolis,Los Angeles,2025-11-09,2025-11-12,Delayed,2974,Air,4.89,331.18,Retail,Operational,3
+SHP00404,New York,Seattle,2025-04-28,2025-05-01,Delivered,4164,Air,7.96,495.12,Government,None,3
+SHP00405,Phoenix,Chicago,2025-10-28,2025-11-02,Delivered,2825,Ground,23.24,227.32,Government,None,5
+SHP00406,Seattle,Atlanta,2025-06-10,2025-06-13,Delivered,4118,Air,11.05,492.62,Retail,None,3
+SHP00407,Houston,Philadelphia,2025-07-17,2025-07-21,Delivered,2483,Ground,4.42,192.75,Business,None,4
+SHP00408,Atlanta,Minneapolis,2025-09-17,2025-09-19,Delivered,1882,Air,28.54,301.34,Business,None,2
+SHP00409,Atlanta,San Antonio,2025-05-28,2025-06-01,Delivered,1675,Freight,2.68,88.15,Business,None,4
+SHP00410,Los Angeles,San Jose,2025-08-28,2025-08-29,Delivered,543,Ground,10.9,70.82,Retail,None,1
+SHP00411,Miami,Dallas,2025-02-16,2025-02-22,Delayed,2081,Ground,2.44,158.9,Retail,Operational,6
+SHP00412,Portland,Los Angeles,2025-07-17,2025-07-20,Delivered,1701,Ground,11.18,135.72,Business,None,3
+SHP00413,Jacksonville,Boston,2025-02-16,2025-02-20,Delivered,1791,Freight,6.88,104.76,Business,None,4
+SHP00414,Detroit,Phoenix,2025-03-19,2025-03-21,In Transit,2997,Air,22.64,395.74,Business,None,2
+SHP00415,Chicago,Houston,2025-05-04,2025-05-08,Delivered,1597,Freight,16.65,120.59,Business,None,4
+SHP00416,New York,Portland,2025-03-16,2025-03-24,Delayed,4136,Ground,5.48,304.14,Business,Operational,8
+SHP00417,New York,Houston,2025-12-25,2025-12-30,Delivered,2868,Ground,4.65,217.21,Business,None,5
+SHP00418,Minneapolis,Detroit,2025-05-17,2025-05-21,Delayed,1076,Ground,6.9,91.16,Business,Operational,4
+SHP00419,Austin,Houston,2025-03-31,2025-04-01,Delivered,268,Air,44.44,145.41,Retail,None,1
+SHP00420,Phoenix,Miami,2025-11-21,2025-11-27,Delivered,3900,Ground,35.74,317.15,Retail,None,6
+SHP00421,Jacksonville,Miami,2025-03-02,2025-03-03,Delivered,607,Ground,3.96,55.2,Business,None,1
+SHP00422,Chicago,San Jose,2025-05-18,2025-05-23,Delayed,3810,Air,17.82,476.38,Business,Weather,5
+SHP00423,New York,Detroit,2025-02-19,2025-02-21,Delivered,999,Ground,2.07,94.1,Business,None,2
+SHP00424,New York,Detroit,2025-09-16,2025-09-17,Delivered,888,Air,6.17,110.4,Business,None,1
+SHP00425,San Diego,Denver,2025-04-17,2025-04-18,Delivered,1693,Air,4.1,196.93,Business,None,1
+SHP00426,San Jose,Boston,2025-04-23,2025-04-26,Delivered,5359,Air,22.4,639.01,Business,None,3
+SHP00427,Austin,Jacksonville,2025-12-16,2025-12-17,In Transit,1740,Air,3.01,209.38,Retail,None,1
+SHP00428,Jacksonville,Houston,2025-09-11,2025-09-14,In Transit,1463,Ground,13.0,111.19,Retail,None,3
+SHP00429,Seattle,Chicago,2025-04-28,2025-04-30,Delivered,3248,Air,9.03,376.91,Business,None,2
+SHP00430,Jacksonville,Portland,2025-07-17,2025-07-24,Delivered,4882,Freight,7.77,259.23,Retail,None,7
+SHP00431,Denver,Jacksonville,2025-12-03,2025-12-08,Delivered,3042,Ground,37.37,275.24,Business,None,5
+SHP00432,Los Angeles,San Antonio,2025-12-31,2026-01-02,Delivered,2400,Air,40.28,370.52,Business,None,2
+SHP00433,Minneapolis,Austin,2025-02-20,2025-02-24,Delivered,2126,Ground,7.98,164.39,Retail,None,4
+SHP00434,Detroit,New York,2025-09-02,2025-09-07,Delayed,929,Freight,6.73,56.61,Retail,Operational,5
+SHP00435,Chicago,Philadelphia,2025-02-04,2025-02-07,Delivered,1344,Ground,2.51,104.29,Government,None,3
+SHP00436,Miami,Boston,2025-10-29,2025-10-31,Delivered,2524,Air,8.99,302.39,Retail,None,2
+SHP00437,San Diego,Boston,2025-03-10,2025-03-17,Delivered,4749,Freight,47.48,324.3,Government,None,7
+SHP00438,San Jose,Minneapolis,2025-12-15,2025-12-20,Delivered,3001,Ground,8.09,241.55,Government,None,5
+SHP00439,Los Angeles,Austin,2025-11-16,2025-11-18,Delivered,2467,Air,16.77,313.4,Retail,None,2
+SHP00440,Minneapolis,Los Angeles,2025-02-18,2025-02-20,Delivered,2599,Air,2.75,304.27,Business,None,2
+SHP00441,Dallas,Denver,2025-03-15,2025-03-18,Delivered,1335,Ground,6.24,125.22,Retail,None,3
+SHP00442,San Antonio,Los Angeles,2025-07-11,2025-07-13,Delivered,2116,Air,13.37,267.32,Government,None,2
+SHP00443,Houston,Miami,2025-09-18,2025-09-21,Delivered,1835,Ground,9.87,135.61,Retail,None,3
+SHP00444,Detroit,Chicago,2025-12-22,2025-12-25,Delayed,478,Ground,18.19,49.59,Business,Weather,3
+SHP00445,Seattle,Dallas,2025-03-11,2025-03-19,Delayed,3010,Freight,5.41,191.66,Retail,Weather,8
+SHP00446,Austin,San Antonio,2025-03-31,2025-04-01,Delivered,132,Ground,2.04,25.0,Business,None,1
+SHP00447,Houston,Boston,2025-09-17,2025-09-19,In Transit,2970,Air,23.42,395.46,Business,None,2
+SHP00448,Houston,Austin,2025-05-06,2025-05-07,Delivered,300,Air,4.07,50.28,Business,None,1
+SHP00449,San Jose,Portland,2025-08-19,2025-08-24,In Transit,957,Ground,13.88,82.91,Retail,Operational,5
+SHP00450,Phoenix,Los Angeles,2025-10-22,2025-10-24,Delivered,732,Ground,13.24,69.01,Retail,None,2
+SHP00451,Dallas,Boston,2025-05-09,2025-05-14,In Transit,2714,Ground,2.19,186.31,Business,None,5
+SHP00452,Chicago,Denver,2025-10-07,2025-10-09,Delivered,1917,Air,22.02,285.08,Business,None,2
+SHP00453,Miami,Portland,2025-11-09,2025-11-15,Delayed,5611,Air,5.58,652.29,Business,Operational,6
+SHP00454,Chicago,Austin,2025-04-10,2025-04-12,Delivered,1850,Air,9.46,237.95,Retail,None,2
+SHP00455,Atlanta,Chicago,2025-11-22,2025-11-24,Delivered,1116,Ground,6.66,81.33,Business,None,2
+SHP00456,Houston,Miami,2025-10-24,2025-10-26,Delivered,1822,Air,35.84,303.75,Business,None,2
+SHP00457,Detroit,Jacksonville,2025-07-01,2025-07-04,Delivered,1620,Ground,28.27,177.09,Business,None,3
+SHP00458,Miami,Boston,2025-06-23,2025-06-29,Delayed,2173,Ground,1.93,176.93,Business,Weather,6
+SHP00459,San Antonio,Atlanta,2025-11-12,2025-11-16,In Transit,1501,Freight,61.56,148.11,Business,None,4
+SHP00460,Phoenix,Portland,2025-12-30,2026-01-02,Delivered,1722,Ground,5.07,135.87,Retail,None,3
+SHP00461,Jacksonville,Philadelphia,2025-07-07,2025-07-08,In Transit,1418,Air,53.9,297.06,Business,None,1
+SHP00462,Miami,Minneapolis,2025-02-26,2025-03-06,Delayed,2726,Ground,7.26,224.51,Retail,Operational,8
+SHP00463,Seattle,Phoenix,2025-01-31,2025-02-04,Delivered,2162,Ground,6.75,179.92,Business,None,4
+SHP00464,Chicago,New York,2025-03-25,2025-03-28,Delivered,1485,Ground,7.31,120.85,Business,None,3
+SHP00465,Dallas,Philadelphia,2025-06-01,2025-06-07,Delivered,2394,Freight,6.42,140.34,Business,None,6
+SHP00466,Miami,Boston,2025-02-05,2025-02-09,Delivered,2417,Ground,77.15,273.87,Retail,None,4
+SHP00467,Miami,Los Angeles,2025-08-01,2025-08-05,Delayed,4337,Air,8.46,490.92,Government,Weather,4
+SHP00468,Portland,Chicago,2025-12-30,2026-01-01,Delivered,3563,Air,6.98,432.78,Government,None,2
+SHP00469,Atlanta,Miami,2025-04-16,2025-04-18,Delivered,1245,Ground,9.64,102.74,Retail,None,2
+SHP00470,Seattle,Jacksonville,2025-12-08,2025-12-15,Delivered,5008,Ground,3.97,366.59,Business,None,7
+SHP00471,Minneapolis,Detroit,2025-08-08,2025-08-09,Delivered,1129,Air,35.08,213.19,Retail,None,1
+SHP00472,Miami,Boston,2025-06-12,2025-06-16,Delivered,2141,Ground,2.58,158.22,Retail,None,4
+SHP00473,Houston,Jacksonville,2025-08-08,2025-08-11,Delivered,1664,Ground,5.36,133.75,Business,None,3
+SHP00474,Jacksonville,Atlanta,2025-09-27,2025-09-28,Delivered,568,Air,20.01,130.91,Retail,None,1
+SHP00475,Dallas,San Diego,2025-04-30,2025-05-04,Delivered,2105,Ground,9.36,167.2,Business,None,4
+SHP00476,Minneapolis,Denver,2025-12-02,2025-12-06,Delivered,1449,Freight,14.39,89.63,Business,None,4
+SHP00477,Jacksonville,Miami,2025-07-01,2025-07-02,Delivered,574,Air,33.22,156.95,Business,None,1
+SHP00478,Dallas,San Diego,2025-04-16,2025-04-20,Delivered,2320,Ground,21.18,191.09,Business,None,4
+SHP00479,San Antonio,Boston,2025-08-05,2025-08-10,Delivered,3142,Ground,10.14,260.36,Business,None,5
+SHP00480,Denver,Detroit,2025-07-24,2025-07-29,Delivered,2151,Freight,53.3,171.7,Business,None,5
+SHP00481,Portland,San Antonio,2025-03-11,2025-03-18,Delivered,3401,Freight,5.29,188.6,Business,None,7
+SHP00482,Minneapolis,Chicago,2025-02-13,2025-02-15,Delivered,680,Ground,8.29,95.71,Business,None,2
+SHP00483,Boston,Jacksonville,2025-11-25,2025-11-28,Delivered,1894,Ground,8.79,164.09,Retail,None,3
+SHP00484,Atlanta,Chicago,2025-10-28,2025-10-30,Delivered,1072,Ground,8.27,87.89,Retail,None,2
+SHP00485,Phoenix,Portland,2025-08-16,2025-08-21,Delayed,2039,Ground,3.64,148.89,Business,Weather,5
+SHP00486,Chicago,Denver,2025-07-03,2025-07-04,Delivered,1605,Air,2.35,199.67,Business,None,1
+SHP00487,Jacksonville,Boston,2025-04-17,2025-04-21,Delayed,1895,Air,12.87,251.07,Business,Operational,4
+SHP00488,Portland,Denver,2025-03-25,2025-03-29,Delivered,2015,Ground,5.27,169.55,Government,None,4
+SHP00489,Houston,San Antonio,2025-12-04,2025-12-05,Delivered,384,Ground,45.68,92.54,Business,None,1
+SHP00490,Atlanta,Miami,2025-09-07,2025-09-08,In Transit,1122,Air,8.49,164.97,Business,None,1
+SHP00491,San Antonio,Jacksonville,2025-12-29,2026-01-05,In Transit,2016,Freight,7.29,99.53,Business,Weather,7
+SHP00492,Seattle,Portland,2025-01-21,2025-01-22,In Transit,294,Air,22.88,99.81,Retail,None,1
+SHP00493,San Jose,Houston,2025-07-15,2025-07-20,Delayed,3292,Air,12.7,393.61,Business,Operational,5
+SHP00494,San Antonio,Dallas,2025-06-27,2025-06-28,Delivered,482,Ground,7.77,52.42,Business,None,1
+SHP00495,Denver,Philadelphia,2025-01-07,2025-01-12,Delivered,2791,Ground,5.24,210.37,Business,None,5
+SHP00496,Phoenix,Atlanta,2025-03-11,2025-03-13,Delivered,2848,Air,100.0,576.25,Business,None,2
+SHP00497,Chicago,Los Angeles,2025-05-07,2025-05-12,Delivered,3151,Ground,12.27,231.37,Retail,None,5
+SHP00498,Austin,San Diego,2025-06-09,2025-06-18,Delayed,2227,Freight,22.69,124.97,Retail,Weather,9
+SHP00499,Austin,Seattle,2025-09-05,2025-09-07,Delivered,3014,Air,3.78,337.13,Retail,None,2
+SHP00500,Detroit,Miami,2025-07-22,2025-07-27,Delayed,2250,Ground,5.52,187.45,Retail,Operational,5
+SHP00501,Boston,San Diego,2025-05-28,2025-06-04,Delivered,4736,Ground,54.35,387.96,Business,None,7
+SHP00502,Jacksonville,Detroit,2025-05-23,2025-05-25,Delayed,1506,Air,29.59,241.8,Retail,Weather,2
+SHP00503,Dallas,Detroit,2025-07-18,2025-07-22,Delivered,2042,Ground,13.32,181.25,Retail,None,4
+SHP00504,San Jose,Denver,2025-06-03,2025-06-06,In Transit,1737,Ground,6.53,140.9,Business,None,3
+SHP00505,Jacksonville,Boston,2025-05-22,2025-05-25,Delivered,1758,Ground,7.4,157.71,Retail,None,3
+SHP00506,Miami,Philadelphia,2025-11-09,2025-11-13,Delivered,2068,Ground,5.08,137.81,Business,None,4
+SHP00507,Philadelphia,Austin,2025-06-14,2025-06-16,In Transit,2453,Air,3.38,284.18,Business,None,2
+SHP00508,San Antonio,Seattle,2025-11-10,2025-11-17,Delayed,3540,Ground,19.79,297.49,Retail,Weather,7
+SHP00509,Denver,New York,2025-01-21,2025-01-23,Delivered,3257,Air,14.27,387.48,Retail,None,2
+SHP00510,Seattle,Philadelphia,2025-03-23,2025-03-30,Delivered,4347,Ground,16.87,344.94,Retail,None,7
+SHP00511,San Diego,Dallas,2025-03-10,2025-03-14,Delivered,2389,Ground,6.78,183.44,Business,None,4
+SHP00512,San Jose,San Diego,2025-05-11,2025-05-13,Delivered,790,Ground,11.22,88.52,Retail,None,2
+SHP00513,Dallas,Austin,2025-03-28,2025-03-29,Delivered,342,Freight,6.25,53.58,Business,None,1
+SHP00514,Detroit,Minneapolis,2025-08-06,2025-08-08,Delivered,926,Ground,4.86,89.44,Business,None,2
+SHP00515,Los Angeles,Dallas,2025-11-01,2025-11-03,Delivered,2236,Air,37.23,338.75,Government,None,2
+SHP00516,Phoenix,Miami,2025-12-11,2025-12-18,Delivered,4085,Freight,10.01,243.17,Retail,None,7
+SHP00517,Phoenix,Jacksonville,2025-12-07,2025-12-10,Delayed,3309,Air,13.89,397.77,Business,Operational,3
+SHP00518,Philadelphia,Denver,2025-06-10,2025-06-12,In Transit,3007,Air,18.36,387.1,Retail,None,2
+SHP00519,Minneapolis,Boston,2025-06-27,2025-07-01,Delivered,2134,Ground,10.11,158.23,Business,None,4
+SHP00520,San Diego,Atlanta,2025-04-27,2025-05-03,Delivered,3638,Ground,11.07,277.12,Business,None,6
+SHP00521,Atlanta,Portland,2025-07-15,2025-07-21,Delivered,3718,Ground,3.58,286.75,Business,None,6
+SHP00522,Seattle,New York,2025-11-23,2025-11-28,Delayed,4409,Air,4.21,497.69,Government,Customs,5
+SHP00523,New York,San Jose,2025-03-27,2025-04-03,Delivered,5048,Ground,4.03,376.63,Business,None,7
+SHP00524,Portland,San Diego,2025-10-16,2025-10-17,Delivered,1650,Air,15.1,266.56,Retail,None,1
+SHP00525,Miami,Detroit,2025-03-22,2025-03-27,Delivered,2049,Freight,9.59,129.83,Business,None,5
+SHP00526,San Antonio,New York,2025-06-01,2025-06-03,Delivered,2679,Air,4.21,321.81,Retail,None,2
+SHP00527,Seattle,Los Angeles,2025-03-02,2025-03-06,Delivered,1792,Freight,14.78,127.21,Business,None,4
+SHP00528,Houston,New York,2025-03-02,2025-03-07,Delivered,2899,Ground,14.32,233.45,Retail,None,5
+SHP00529,Houston,New York,2025-12-20,2025-12-24,Delivered,2425,Ground,5.0,195.85,Business,None,4
+SHP00530,Philadelphia,Dallas,2025-01-28,2025-02-01,Delivered,2292,Ground,8.81,179.33,Retail,None,4
+SHP00531,Minneapolis,Seattle,2025-02-12,2025-02-16,Delivered,2525,Ground,14.37,197.43,Government,None,4
+SHP00532,Jacksonville,New York,2025-06-18,2025-06-21,Delivered,1658,Ground,4.35,115.08,Retail,None,3
+SHP00533,San Antonio,Seattle,2025-03-27,2025-03-29,In Transit,3478,Air,14.6,421.55,Business,None,2
+SHP00534,San Jose,Portland,2025-06-26,2025-06-29,Delayed,1052,Air,11.66,167.42,Government,Weather,3
+SHP00535,Minneapolis,San Antonio,2025-01-17,2025-01-22,Delivered,2218,Freight,3.86,122.53,Business,None,5
+SHP00536,San Antonio,Los Angeles,2025-04-08,2025-04-12,Delivered,2325,Ground,10.88,190.2,Retail,None,4
+SHP00537,Chicago,Philadelphia,2025-07-17,2025-07-20,Delivered,1361,Ground,12.31,122.07,Retail,None,3
+SHP00538,Seattle,San Antonio,2025-04-08,2025-04-11,Delivered,3605,Air,5.3,409.61,Business,None,3
+SHP00539,Seattle,Denver,2025-03-06,2025-03-09,Delivered,1826,Ground,5.67,124.3,Business,None,3
+SHP00540,Detroit,Boston,2025-11-26,2025-11-30,Delayed,1100,Ground,3.83,111.13,Business,Operational,4
+SHP00541,Portland,Los Angeles,2025-12-07,2025-12-10,Delivered,1437,Ground,6.16,126.93,Retail,None,3
+SHP00542,San Diego,San Jose,2025-01-05,2025-01-07,Delivered,760,Ground,8.93,110.27,Retail,None,2
+SHP00543,Dallas,Jacksonville,2025-01-02,2025-01-07,Delivered,1896,Freight,5.68,131.66,Business,None,5
+SHP00544,San Antonio,Miami,2025-01-22,2025-01-24,Delivered,2127,Air,2.55,266.92,Business,None,2
+SHP00545,New York,San Diego,2025-04-22,2025-04-29,Delivered,4318,Ground,5.03,294.17,Business,None,7
+SHP00546,Chicago,Austin,2025-02-26,2025-03-02,Delivered,1956,Ground,6.33,135.03,Business,None,4
+SHP00547,Seattle,Chicago,2025-03-07,2025-03-13,Delivered,3307,Ground,18.07,263.87,Business,None,6
+SHP00548,Miami,Philadelphia,2025-11-26,2025-11-28,Delayed,1789,Air,14.96,230.34,Retail,Operational,2
+SHP00549,New York,Dallas,2025-04-08,2025-04-10,Delivered,2526,Air,18.37,323.72,Business,None,2
+SHP00550,Philadelphia,Dallas,2025-05-24,2025-05-30,Delivered,2409,Freight,4.82,174.92,Retail,None,6
+SHP00551,Philadelphia,San Antonio,2025-05-05,2025-05-10,Delivered,3000,Ground,10.18,246.51,Retail,None,5
+SHP00552,Jacksonville,Dallas,2025-06-16,2025-06-19,Delivered,1539,Ground,1.15,109.92,Business,None,3
+SHP00553,Seattle,Detroit,2025-03-27,2025-04-03,Delivered,3476,Freight,13.0,179.06,Retail,None,7
+SHP00554,Seattle,Jacksonville,2025-03-17,2025-03-24,Delivered,4653,Ground,15.17,338.89,Business,None,7
+SHP00555,Boston,San Diego,2025-12-10,2025-12-14,Delayed,4637,Air,6.69,525.17,Business,Operational,4
+SHP00556,Atlanta,San Diego,2025-10-21,2025-10-27,Delivered,3667,Ground,11.6,275.58,Business,None,6
+SHP00557,Austin,Detroit,2025-02-28,2025-03-04,Delivered,2194,Ground,2.49,152.08,Business,None,4
+SHP00558,Phoenix,Portland,2025-05-18,2025-05-21,Delivered,1845,Ground,4.57,159.96,Business,None,3
+SHP00559,Houston,Boston,2025-04-09,2025-04-15,Delivered,3323,Ground,17.3,254.92,Business,None,6
+SHP00560,Chicago,San Antonio,2025-07-11,2025-07-16,Delayed,2047,Ground,13.94,180.1,Business,Customs,5
+SHP00561,Minneapolis,Austin,2025-08-31,2025-09-06,Delayed,1821,Ground,6.36,147.74,Business,Weather,6
+SHP00562,Portland,Atlanta,2025-11-15,2025-11-22,Delivered,4154,Ground,17.99,332.12,Business,None,7
+SHP00563,Detroit,Houston,2025-02-18,2025-02-20,Delivered,2216,Air,10.15,275.83,Business,None,2
+SHP00564,Boston,Philadelphia,2025-02-01,2025-02-03,Delayed,535,Air,5.88,75.79,Business,Customs,2
+SHP00565,Dallas,Chicago,2025-10-04,2025-10-07,Delivered,1415,Ground,7.73,114.09,Business,None,3
+SHP00566,Miami,Dallas,2025-01-20,2025-01-22,Delivered,2310,Air,6.13,272.18,Government,None,2
+SHP00567,Denver,San Jose,2025-06-03,2025-06-04,Delivered,1733,Air,3.3,234.86,Business,None,1
+SHP00568,Boston,Denver,2025-03-09,2025-03-14,Delivered,3096,Ground,26.26,260.58,Retail,None,5
+SHP00569,New York,Austin,2025-08-02,2025-08-08,Delivered,2663,Freight,5.57,158.54,Business,None,6
+SHP00570,Chicago,Detroit,2025-05-23,2025-05-24,Delivered,410,Ground,4.45,59.25,Government,None,1
+SHP00571,Atlanta,Jacksonville,2025-08-20,2025-08-21,Delivered,574,Air,2.46,82.9,Business,None,1
+SHP00572,Austin,Jacksonville,2025-08-01,2025-08-02,In Transit,1667,Air,0.96,210.8,Government,None,1
+SHP00573,Jacksonville,Seattle,2025-03-20,2025-03-23,Delivered,4266,Air,16.38,510.58,Retail,None,3
+SHP00574,San Jose,Seattle,2025-08-02,2025-08-03,Delivered,1442,Air,17.72,207.58,Business,None,1
+SHP00575,Atlanta,Minneapolis,2025-04-26,2025-04-30,Delivered,1660,Freight,24.88,111.95,Retail,None,4
+SHP00576,San Diego,Minneapolis,2025-04-02,2025-04-07,Delayed,2606,Air,7.95,337.73,Business,Operational,5
+SHP00577,Philadelphia,Denver,2025-09-27,2025-10-02,Delivered,2694,Ground,6.86,206.27,Business,None,5
+SHP00578,Jacksonville,Houston,2025-06-17,2025-06-18,Delivered,1434,Air,5.86,169.85,Retail,None,1
+SHP00579,San Diego,Seattle,2025-02-27,2025-03-04,Delivered,1889,Freight,6.33,121.29,Government,None,5
+SHP00580,Houston,San Diego,2025-10-11,2025-10-15,Delivered,2547,Ground,23.38,210.79,Business,None,4
+SHP00581,San Diego,Minneapolis,2025-01-26,2025-02-01,Delivered,2684,Freight,8.82,157.83,Business,None,6
+SHP00582,Detroit,Jacksonville,2025-03-07,2025-03-10,Delivered,1447,Ground,12.45,133.31,Retail,None,3
+SHP00583,Phoenix,Detroit,2025-09-05,2025-09-11,Delivered,3371,Ground,6.2,270.54,Retail,None,6
+SHP00584,Dallas,Philadelphia,2025-09-11,2025-09-13,Delivered,2543,Air,27.74,357.44,Retail,None,2
+SHP00585,Houston,Detroit,2025-02-13,2025-02-17,In Transit,2062,Ground,1.79,149.01,Retail,None,4
+SHP00586,Miami,Minneapolis,2025-04-07,2025-04-14,Delayed,2893,Ground,3.2,209.83,Business,Operational,7
+SHP00587,Dallas,Phoenix,2025-02-11,2025-02-14,Delivered,1606,Ground,12.46,148.28,Government,None,3
+SHP00588,New York,Dallas,2025-08-15,2025-08-17,Delivered,2582,Air,39.97,366.28,Business,None,2
+SHP00589,Portland,Chicago,2025-09-19,2025-09-23,Delayed,3323,Air,7.45,379.25,Business,Customs,4
+SHP00590,Seattle,San Jose,2025-06-16,2025-06-20,Delayed,1310,Ground,4.41,112.36,Business,Operational,4
+SHP00591,Atlanta,Minneapolis,2025-10-06,2025-10-11,Delayed,1865,Ground,21.13,148.81,Retail,Operational,5
+SHP00592,Seattle,Chicago,2025-03-30,2025-04-06,Delayed,2939,Ground,11.88,226.55,Business,Operational,7
+SHP00593,Denver,Boston,2025-06-27,2025-06-29,Delivered,3539,Air,27.02,456.32,Retail,None,2
+SHP00594,Chicago,New York,2025-07-16,2025-07-18,Delivered,1237,Ground,3.01,113.56,Business,None,2
+SHP00595,Philadelphia,San Antonio,2025-11-03,2025-11-05,Delivered,3027,Air,25.28,399.58,Business,None,2
+SHP00596,Detroit,Jacksonville,2025-09-24,2025-09-25,Delivered,1613,Air,2.42,209.25,Retail,None,1
+SHP00597,Minneapolis,Miami,2025-09-25,2025-09-30,Delivered,3072,Ground,7.06,234.02,Business,None,5
+SHP00598,Phoenix,Portland,2025-03-15,2025-03-16,Delivered,1738,Air,12.82,254.79,Business,None,1
+SHP00599,Boston,Phoenix,2025-01-08,2025-01-11,Delivered,4395,Air,10.57,498.38,Business,None,3
+SHP00600,Los Angeles,Houston,2025-10-24,2025-10-28,Delivered,2593,Ground,22.23,239.63,Government,None,4
+SHP00601,San Jose,Jacksonville,2025-06-13,2025-06-16,Delivered,4621,Air,1.91,513.72,Business,None,3
+SHP00602,Detroit,Portland,2025-03-26,2025-03-29,Delivered,3742,Air,10.17,461.23,Business,None,3
+SHP00603,Seattle,Detroit,2025-03-13,2025-03-16,In Transit,3687,Air,25.02,487.47,Business,None,3
+SHP00604,Phoenix,Miami,2025-02-24,2025-03-01,Delayed,3686,Air,9.49,401.64,Business,Operational,5
+SHP00605,New York,Minneapolis,2025-02-16,2025-02-18,Delivered,1844,Air,3.42,228.11,Business,None,2
+SHP00606,New York,Dallas,2025-08-26,2025-08-30,Delivered,2582,Ground,21.25,230.17,Business,None,4
+SHP00607,Detroit,Houston,2025-04-14,2025-04-17,Delivered,1921,Ground,5.2,168.33,Business,None,3
+SHP00608,Boston,Los Angeles,2025-07-29,2025-08-01,Delivered,5380,Air,4.48,592.67,Government,None,3
+SHP00609,Miami,Houston,2025-02-11,2025-02-15,Delayed,1913,Ground,4.02,157.39,Business,Weather,4
+SHP00610,Austin,Los Angeles,2025-11-12,2025-11-16,Delivered,2540,Ground,7.62,199.97,Business,None,4
+SHP00611,Miami,Boston,2025-09-25,2025-10-02,Delayed,2241,Freight,10.54,146.19,Business,Operational,7
+SHP00612,Seattle,Los Angeles,2025-09-20,2025-09-24,Delivered,1962,Ground,3.07,164.39,Business,None,4
+SHP00613,New York,Houston,2025-12-02,2025-12-07,Delivered,2857,Ground,3.65,227.9,Retail,None,5
+SHP00614,Los Angeles,Philadelphia,2025-12-31,2026-01-07,In Transit,4686,Ground,5.0,332.28,Business,None,7
+SHP00615,Dallas,San Antonio,2025-09-16,2025-09-19,Delayed,490,Ground,4.01,56.72,Business,Weather,3
+SHP00616,Chicago,San Jose,2025-10-10,2025-10-16,In Transit,3340,Ground,9.31,254.72,Retail,None,6
+SHP00617,New York,Minneapolis,2025-04-24,2025-04-26,Delivered,2051,Air,12.27,263.08,Business,None,2
+SHP00618,Atlanta,Minneapolis,2025-12-29,2025-12-30,Delivered,1718,Air,10.92,225.03,Business,None,1
+SHP00619,Philadelphia,Jacksonville,2025-02-09,2025-02-13,In Transit,1304,Ground,10.93,120.23,Business,Customs,4
+SHP00620,Miami,Chicago,2025-08-08,2025-08-13,Delivered,2163,Freight,37.35,153.87,Business,None,5
+SHP00621,Phoenix,Seattle,2025-05-09,2025-05-13,Delivered,2303,Ground,12.94,199.02,Business,None,4
+SHP00622,Phoenix,Detroit,2025-01-08,2025-01-15,Delayed,3429,Ground,17.57,286.24,Business,Customs,7
+SHP00623,Philadelphia,San Diego,2025-04-11,2025-04-18,Delivered,4936,Ground,6.34,349.04,Retail,None,7
+SHP00624,Chicago,Boston,2025-06-25,2025-06-28,Delivered,1648,Ground,20.13,169.05,Retail,None,3
+SHP00625,Phoenix,New York,2025-04-17,2025-04-20,Delivered,3829,Air,6.09,433.32,Business,None,3
+SHP00626,Phoenix,Chicago,2025-04-11,2025-04-13,In Transit,2548,Air,12.8,331.68,Business,None,2
+SHP00627,San Jose,San Diego,2025-09-17,2025-09-19,Delivered,735,Ground,2.81,84.43,Business,None,2
+SHP00628,San Jose,Houston,2025-09-03,2025-09-08,Delivered,2730,Ground,10.39,213.01,Business,None,5
+SHP00629,Minneapolis,Atlanta,2025-10-02,2025-10-05,Delivered,1677,Ground,3.94,124.43,Business,None,3
+SHP00630,Miami,San Jose,2025-02-01,2025-02-08,Delivered,4521,Ground,20.0,341.36,Government,None,7
+SHP00631,Denver,Jacksonville,2025-05-17,2025-05-19,Delivered,2719,Air,19.0,358.59,Retail,None,2
+SHP00632,Dallas,Denver,2025-01-12,2025-01-16,Delivered,1369,Freight,6.07,115.23,Government,None,4
+SHP00633,Denver,Los Angeles,2025-10-29,2025-11-01,Delivered,1546,Ground,51.53,166.8,Retail,None,3
+SHP00634,New York,Phoenix,2025-01-16,2025-01-23,Delivered,4372,Ground,7.08,322.7,Business,None,7
+SHP00635,Minneapolis,Phoenix,2025-05-09,2025-05-13,Delivered,2472,Ground,2.29,185.02,Business,None,4
+SHP00636,Seattle,Philadelphia,2025-03-04,2025-03-07,Delivered,4246,Air,4.65,479.25,Business,None,3
+SHP00637,Seattle,Dallas,2025-04-19,2025-04-21,Delivered,3079,Air,3.72,355.49,Business,None,2
+SHP00638,Houston,Boston,2025-01-21,2025-01-26,Delivered,2765,Ground,12.46,212.71,Government,None,5
+SHP00639,New York,Denver,2025-06-07,2025-06-18,Delayed,2968,Freight,3.16,187.1,Business,Operational,11
+SHP00640,Miami,San Antonio,2025-09-26,2025-10-01,Delayed,2252,Ground,5.71,191.67,Retail,Operational,5
+SHP00641,San Diego,Portland,2025-06-11,2025-06-12,Delivered,1602,Air,11.79,217.37,Business,None,1
+SHP00642,Los Angeles,San Antonio,2025-09-17,2025-09-21,Delivered,2130,Ground,10.15,171.34,Retail,None,4
+SHP00643,San Diego,Philadelphia,2025-04-12,2025-04-15,Delivered,4364,Air,8.93,501.83,Government,None,3
+SHP00644,San Antonio,Miami,2025-08-11,2025-08-14,Delayed,2393,Air,10.05,298.65,Retail,Weather,3
+SHP00645,Los Angeles,Chicago,2025-02-28,2025-03-07,Delayed,3494,Ground,6.59,283.33,Retail,Weather,7
+SHP00646,Chicago,Phoenix,2025-09-04,2025-09-11,Delayed,2882,Ground,2.31,212.73,Business,Customs,7
+SHP00647,Detroit,Phoenix,2025-05-08,2025-05-11,Delayed,2930,Air,6.44,336.82,Retail,Weather,3
+SHP00648,Jacksonville,New York,2025-10-10,2025-10-13,Delayed,1674,Air,13.44,223.27,Government,Operational,3
+SHP00649,New York,San Diego,2025-11-21,2025-11-28,Delivered,4870,Freight,8.03,284.51,Retail,None,7
+SHP00650,Jacksonville,Houston,2025-01-25,2025-01-26,Delivered,1585,Air,12.59,207.78,Retail,None,1
+SHP00651,Phoenix,Seattle,2025-05-11,2025-05-15,Delivered,2327,Ground,5.48,179.96,Retail,None,4
+SHP00652,Miami,Boston,2025-12-19,2025-12-23,Delivered,2291,Ground,21.01,203.78,Retail,None,4
+SHP00653,Atlanta,Austin,2025-07-15,2025-07-16,Delivered,1692,Air,1.03,192.51,Business,None,1
+SHP00654,Boston,San Jose,2025-10-08,2025-10-13,Delayed,5511,Air,10.18,613.45,Retail,Customs,5
+SHP00655,Boston,Chicago,2025-06-03,2025-06-07,Delayed,1438,Ground,28.4,136.85,Business,Customs,4
+SHP00656,Phoenix,Denver,2025-05-13,2025-05-15,Delivered,1095,Ground,32.23,121.05,Business,None,2
+SHP00657,Denver,Atlanta,2025-08-15,2025-08-19,Delivered,2520,Ground,7.41,193.25,Business,None,4
+SHP00658,Los Angeles,San Jose,2025-07-08,2025-07-09,Delivered,529,Ground,2.92,55.3,Business,None,1
+SHP00659,Austin,San Jose,2025-09-22,2025-09-29,Delivered,2798,Freight,28.83,196.33,Business,None,7
+SHP00660,Minneapolis,Jacksonville,2025-05-14,2025-05-18,Delivered,2484,Ground,8.64,180.42,Business,None,4
+SHP00661,San Antonio,Dallas,2025-07-30,2025-07-31,Delivered,483,Ground,7.88,66.23,Business,None,1
+SHP00662,Philadelphia,New York,2025-03-01,2025-03-02,Delivered,142,Ground,4.23,25.7,Business,None,1
+SHP00663,Los Angeles,Phoenix,2025-12-30,2026-01-01,Delivered,687,Ground,3.12,44.35,Business,None,2
+SHP00664,Philadelphia,Portland,2025-12-30,2026-01-06,Delivered,4263,Ground,14.57,323.99,Retail,None,7
+SHP00665,Detroit,San Diego,2025-08-01,2025-08-07,Delivered,3738,Ground,15.95,305.71,Government,None,6
+SHP00666,Los Angeles,Austin,2025-08-04,2025-08-10,Delayed,2107,Ground,10.71,182.8,Retail,Operational,6
+SHP00667,Detroit,Jacksonville,2025-08-14,2025-08-15,Delivered,1610,Air,4.71,199.27,Government,None,1
+SHP00668,Boston,New York,2025-05-11,2025-05-12,Delivered,361,Ground,3.65,57.8,Retail,None,1
+SHP00669,Minneapolis,Portland,2025-03-17,2025-03-19,Delivered,2829,Air,2.67,329.25,Business,None,2
+SHP00670,Los Angeles,Austin,2025-10-13,2025-10-15,Delivered,2381,Air,5.6,297.36,Retail,None,2
+SHP00671,Portland,Phoenix,2025-10-04,2025-10-06,Delivered,1921,Air,3.84,211.74,Retail,None,2
+SHP00672,Philadelphia,Boston,2025-06-05,2025-06-06,Delivered,533,Ground,2.11,38.99,Business,None,1
+SHP00673,New York,Phoenix,2025-09-05,2025-09-11,Delivered,3740,Ground,15.7,298.48,Business,None,6
+SHP00674,Boston,Jacksonville,2025-08-06,2025-08-08,Delivered,1963,Air,2.94,252.53,Retail,None,2
+SHP00675,San Jose,Phoenix,2025-07-09,2025-07-11,Delivered,1080,Ground,20.83,120.53,Business,None,2
+SHP00676,Minneapolis,Miami,2025-06-12,2025-06-17,Delivered,3122,Ground,12.62,237.73,Retail,None,5
+SHP00677,Miami,Jacksonville,2025-06-29,2025-06-30,Delivered,564,Air,11.59,93.52,Business,None,1
+SHP00678,Phoenix,Boston,2025-02-03,2025-02-11,Delayed,4276,Ground,37.17,350.31,Retail,Operational,8
+SHP00679,Houston,Boston,2025-02-10,2025-02-15,Delivered,3159,Ground,3.03,248.31,Business,None,5
+SHP00680,San Jose,Philadelphia,2025-11-03,2025-11-10,Delivered,4683,Ground,18.97,353.99,Business,None,7
+SHP00681,Miami,Jacksonville,2025-12-04,2025-12-05,In Transit,567,Ground,7.01,75.24,Business,None,1
+SHP00682,San Jose,Portland,2025-11-10,2025-11-12,Delivered,1083,Ground,80.27,200.83,Retail,None,2
+SHP00683,Miami,Detroit,2025-03-16,2025-03-22,Delayed,2252,Air,6.53,294.46,Retail,Operational,6
+SHP00684,Portland,Denver,2025-10-06,2025-10-09,Delivered,1936,Ground,5.69,156.45,Retail,None,3
+SHP00685,Phoenix,Los Angeles,2025-06-25,2025-06-26,In Transit,657,Air,12.96,116.46,Business,None,1
+SHP00686,Los Angeles,Dallas,2025-05-30,2025-06-05,Delivered,2372,Freight,7.56,158.32,Retail,None,6
+SHP00687,Philadelphia,Phoenix,2025-09-30,2025-10-04,Delayed,3888,Air,4.74,435.06,Business,Customs,4
+SHP00688,Los Angeles,Portland,2025-11-21,2025-11-22,In Transit,1619,Air,3.96,194.03,Business,None,1
+SHP00689,Seattle,New York,2025-04-18,2025-04-25,In Transit,4623,Freight,31.17,263.29,Business,None,7
+SHP00690,Austin,Chicago,2025-05-19,2025-05-24,Delivered,1862,Freight,3.36,99.8,Retail,None,5
+SHP00691,Austin,Philadelphia,2025-12-16,2025-12-21,Delayed,2569,Ground,10.91,226.96,Business,Operational,5
+SHP00692,Atlanta,Phoenix,2025-09-28,2025-09-30,Delivered,2686,Air,22.15,366.56,Business,None,2
+SHP00693,Austin,Phoenix,2025-12-13,2025-12-14,In Transit,1528,Air,23.08,218.97,Retail,None,1
+SHP00694,Minneapolis,New York,2025-10-16,2025-10-19,Delivered,1765,Ground,5.41,156.39,Retail,None,3
+SHP00695,Boston,Miami,2025-07-31,2025-08-02,Delivered,2354,Air,7.57,278.96,Business,None,2
+SHP00696,Atlanta,Minneapolis,2025-09-29,2025-09-30,Delivered,1758,Air,6.42,227.96,Business,None,1
+SHP00697,Austin,Denver,2025-03-07,2025-03-10,Delivered,1370,Ground,2.45,118.86,Business,None,3
+SHP00698,Atlanta,Jacksonville,2025-09-05,2025-09-07,Delivered,590,Freight,14.25,78.48,Business,None,2
+SHP00699,San Diego,San Jose,2025-06-05,2025-06-07,Delivered,705,Ground,9.33,68.62,Retail,None,2
+SHP00700,Houston,Portland,2025-02-16,2025-02-22,Delivered,3668,Ground,30.71,295.46,Business,None,6
+SHP00701,San Diego,Detroit,2025-07-20,2025-07-26,Delivered,3821,Ground,4.48,248.38,Retail,None,6
+SHP00702,Houston,Austin,2025-05-28,2025-05-30,Delayed,269,Air,22.77,97.24,Retail,Operational,2
+SHP00703,Chicago,Los Angeles,2025-05-04,2025-05-09,Delivered,2980,Ground,24.18,257.78,Business,None,5
+SHP00704,Chicago,Detroit,2025-01-01,2025-01-02,Delivered,460,Air,9.39,97.56,Government,None,1
+SHP00705,Detroit,San Antonio,2025-09-04,2025-09-06,Delivered,2285,Air,1.43,280.24,Business,None,2
+SHP00706,Minneapolis,Boston,2025-12-09,2025-12-14,Delayed,2316,Ground,5.84,183.56,Business,Weather,5
+SHP00707,Minneapolis,Austin,2025-05-08,2025-05-14,Delayed,1994,Air,41.18,335.24,Business,Weather,6
+SHP00708,Phoenix,Detroit,2025-07-10,2025-07-17,Delivered,3489,Freight,11.62,207.7,Business,None,7
+SHP00709,Detroit,Jacksonville,2025-03-08,2025-03-09,Delivered,1481,Air,16.27,222.49,Business,None,1
+SHP00710,San Jose,Philadelphia,2025-01-04,2025-01-11,In Transit,4952,Ground,8.37,351.41,Business,None,7
+SHP00711,Philadelphia,Portland,2025-10-30,2025-11-06,Delivered,4663,Ground,7.46,324.88,Retail,None,7
+SHP00712,New York,Seattle,2025-10-21,2025-10-24,In Transit,4773,Air,1.85,524.98,Government,None,3
+SHP00713,Phoenix,Portland,2025-05-23,2025-05-27,Delayed,1786,Air,17.73,253.0,Retail,Operational,4
+SHP00714,Dallas,Atlanta,2025-07-10,2025-07-13,In Transit,1409,Ground,22.6,124.59,Business,None,3
+SHP00715,Jacksonville,Detroit,2025-01-21,2025-01-24,Delivered,1574,Ground,4.02,119.66,Retail,None,3
+SHP00716,Denver,San Jose,2025-08-15,2025-08-18,In Transit,1843,Ground,7.75,143.18,Retail,None,3
+SHP00717,Los Angeles,San Diego,2025-11-09,2025-11-10,Delivered,203,Ground,6.91,47.17,Retail,None,1
+SHP00718,Miami,Detroit,2025-04-27,2025-05-02,Delayed,2368,Ground,12.9,200.72,Retail,Customs,5
+SHP00719,Denver,New York,2025-10-29,2025-11-05,Delayed,2805,Ground,5.68,213.97,Retail,Customs,7
+SHP00720,Seattle,San Diego,2025-05-22,2025-05-26,Delivered,2143,Ground,19.92,192.03,Business,None,4
+SHP00721,Dallas,Philadelphia,2025-02-08,2025-02-13,Delivered,2642,Ground,9.59,212.77,Retail,None,5
+SHP00722,Boston,Phoenix,2025-12-21,2025-12-28,Delivered,4633,Ground,1.03,327.02,Business,None,7
+SHP00723,Boston,Los Angeles,2025-09-09,2025-09-16,Delivered,4913,Ground,13.15,359.67,Government,None,7
+SHP00724,Austin,New York,2025-11-29,2025-12-04,Delivered,2820,Ground,21.05,252.57,Business,None,5
+SHP00725,Atlanta,Austin,2025-07-26,2025-07-31,Delayed,1710,Ground,3.39,105.82,Business,Customs,5
+SHP00726,Miami,San Jose,2025-07-29,2025-08-06,Delayed,4560,Ground,12.77,332.79,Business,Operational,8
+SHP00727,Houston,Detroit,2025-04-25,2025-04-27,Delivered,2112,Air,42.75,343.25,Retail,None,2
+SHP00728,New York,Detroit,2025-08-13,2025-08-15,Delayed,942,Air,9.93,147.29,Business,Operational,2
+SHP00729,San Diego,Miami,2025-05-14,2025-05-21,Delivered,4472,Ground,23.82,363.69,Business,None,7
+SHP00730,Miami,San Diego,2025-09-08,2025-09-18,Delayed,4019,Ground,6.2,318.63,Government,Customs,10
+SHP00731,Chicago,Boston,2025-08-07,2025-08-10,Delivered,1657,Ground,8.89,138.13,Government,None,3
+SHP00732,Portland,San Diego,2025-04-01,2025-04-03,Delivered,1882,Air,7.58,236.15,Business,None,2
+SHP00733,Boston,Miami,2025-12-20,2025-12-24,Delivered,2152,Ground,6.49,174.12,Business,None,4
+SHP00734,Boston,Jacksonville,2025-02-15,2025-02-20,Delivered,2092,Freight,7.96,124.57,Retail,None,5
+SHP00735,Denver,San Diego,2025-02-07,2025-02-08,In Transit,1417,Air,2.26,159.25,Government,None,1
+SHP00736,Denver,Houston,2025-05-22,2025-05-26,In Transit,1610,Freight,6.81,103.69,Business,None,4
+SHP00737,Los Angeles,New York,2025-04-10,2025-04-17,Delivered,4148,Freight,28.14,264.97,Retail,None,7
+SHP00738,Seattle,New York,2025-11-24,2025-12-01,Delivered,4133,Ground,3.98,298.3,Business,None,7
+SHP00739,Denver,Minneapolis,2025-07-09,2025-07-16,Delayed,1436,Ground,3.65,122.35,Retail,Operational,7
+SHP00740,Minneapolis,Atlanta,2025-02-04,2025-02-08,Delivered,1664,Freight,9.51,87.66,Retail,None,4
+SHP00741,San Antonio,Denver,2025-05-27,2025-05-30,Delivered,1493,Ground,9.92,129.64,Business,None,3
+SHP00742,Chicago,Atlanta,2025-01-30,2025-02-05,Delayed,1046,Ground,12.44,97.46,Business,Operational,6
+SHP00743,Boston,Phoenix,2025-11-30,2025-12-07,Delivered,4430,Ground,8.19,311.59,Government,None,7
+SHP00744,Denver,Dallas,2025-03-25,2025-03-27,Delivered,1278,Ground,9.59,122.26,Retail,None,2
+SHP00745,Austin,Los Angeles,2025-10-08,2025-10-12,Delivered,2254,Ground,6.7,199.13,Business,None,4
+SHP00746,Boston,Detroit,2025-12-10,2025-12-11,Delivered,1115,Air,3.05,154.62,Retail,None,1
+SHP00747,Seattle,Philadelphia,2025-09-27,2025-10-04,Delivered,4855,Ground,8.49,368.82,Retail,None,7
+SHP00748,Detroit,Dallas,2025-06-03,2025-06-05,Delivered,1843,Air,16.71,262.7,Business,None,2
+SHP00749,Philadelphia,New York,2025-04-12,2025-04-15,Delayed,152,Freight,13.98,43.24,Retail,Operational,3
+SHP00750,Chicago,Dallas,2025-08-03,2025-08-06,Delivered,1451,Ground,2.05,94.74,Retail,None,3
+SHP00751,Minneapolis,Atlanta,2025-05-30,2025-06-01,Delivered,1822,Air,11.18,237.07,Government,None,2
+SHP00752,Boston,Seattle,2025-03-24,2025-03-31,Delivered,4598,Ground,4.23,339.27,Business,None,7
+SHP00753,Phoenix,Dallas,2025-04-20,2025-04-21,Delivered,1677,Air,29.47,273.22,Business,None,1
+SHP00754,San Jose,Seattle,2025-10-02,2025-10-04,Delivered,1272,Ground,11.91,132.24,Business,None,2
+SHP00755,San Antonio,Dallas,2025-07-20,2025-07-22,Delivered,527,Freight,19.33,47.41,Retail,None,2
+SHP00756,Miami,Austin,2025-10-11,2025-10-15,Delivered,2012,Ground,9.19,171.05,Retail,None,4
+SHP00757,San Antonio,Houston,2025-06-22,2025-06-23,Delivered,378,Air,8.53,63.52,Retail,None,1
+SHP00758,Jacksonville,Los Angeles,2025-11-23,2025-11-26,Delivered,3991,Air,32.18,520.72,Retail,None,3
+SHP00759,Miami,Philadelphia,2025-07-25,2025-07-28,Delivered,1813,Ground,20.63,164.36,Business,None,3
+SHP00760,Seattle,Denver,2025-03-04,2025-03-09,Delivered,2051,Freight,9.98,140.98,Government,None,5
+SHP00761,Portland,Houston,2025-03-14,2025-03-22,Delayed,3345,Ground,7.62,261.31,Business,Customs,8
+SHP00762,Houston,Philadelphia,2025-09-08,2025-09-13,Delivered,2730,Ground,2.11,204.83,Retail,None,5
+SHP00763,San Jose,Minneapolis,2025-05-04,2025-05-09,Delivered,3231,Ground,11.89,224.34,Business,None,5
+SHP00764,Chicago,Philadelphia,2025-05-01,2025-05-06,In Transit,1351,Freight,8.11,97.89,Retail,Weather,5
+SHP00765,Dallas,Los Angeles,2025-10-02,2025-10-06,Delivered,2109,Ground,14.45,173.98,Retail,None,4
+SHP00766,Seattle,Detroit,2025-04-30,2025-05-06,Delivered,3879,Ground,18.71,319.8,Retail,None,6
+SHP00767,Detroit,Seattle,2025-11-13,2025-11-19,Delivered,3587,Ground,25.74,306.22,Business,None,6
+SHP00768,Boston,Dallas,2025-06-13,2025-06-20,Delivered,3162,Freight,12.02,178.99,Business,None,7
+SHP00769,Houston,Minneapolis,2025-10-13,2025-10-15,Delivered,2059,Air,3.71,253.26,Retail,None,2
+SHP00770,Boston,Seattle,2025-09-22,2025-09-30,Delayed,5034,Ground,1.45,366.42,Retail,Customs,8
+SHP00771,Los Angeles,Austin,2025-11-16,2025-11-21,Delayed,2316,Ground,4.48,184.66,Business,Weather,5
+SHP00772,Boston,New York,2025-06-10,2025-06-11,Delivered,362,Air,28.04,126.19,Government,None,1
+SHP00773,San Diego,San Antonio,2025-11-04,2025-11-06,Delivered,1969,Air,42.52,337.26,Business,None,2
+SHP00774,San Diego,Boston,2025-03-30,2025-04-06,Delivered,5171,Ground,7.37,394.23,Business,None,7
+SHP00775,Miami,New York,2025-05-22,2025-05-29,Delayed,2030,Freight,2.61,116.29,Retail,Operational,7
+SHP00776,Jacksonville,San Antonio,2025-07-22,2025-07-25,Delivered,1910,Ground,5.2,140.77,Retail,None,3
+SHP00777,Minneapolis,Boston,2025-11-05,2025-11-10,Delivered,2248,Freight,23.74,162.65,Government,None,5
+SHP00778,San Jose,Minneapolis,2025-08-15,2025-08-20,Delivered,3031,Ground,5.46,205.61,Retail,None,5
+SHP00779,Dallas,New York,2025-11-30,2025-12-04,Delivered,2427,Ground,14.89,207.24,Business,None,4
+SHP00780,Phoenix,Miami,2025-08-10,2025-08-16,Delivered,3814,Ground,10.42,293.62,Business,None,6
+SHP00781,Philadelphia,Miami,2025-02-10,2025-02-13,Delivered,1896,Ground,16.5,137.23,Business,None,3
+SHP00782,Portland,Chicago,2025-07-15,2025-07-24,Delayed,3296,Freight,42.32,216.84,Business,Operational,9
+SHP00783,Los Angeles,Jacksonville,2025-03-09,2025-03-15,Delayed,3646,Air,14.9,463.44,Retail,Operational,6
+SHP00784,Seattle,Philadelphia,2025-09-21,2025-09-28,Delivered,4211,Ground,10.23,297.16,Business,None,7
+SHP00785,Philadelphia,Austin,2025-01-02,2025-01-06,In Transit,2587,Ground,46.48,253.89,Business,None,4
+SHP00786,Phoenix,Chicago,2025-12-27,2025-12-29,In Transit,2870,Air,12.15,342.06,Business,None,2
+SHP00787,New York,San Diego,2025-05-05,2025-05-08,Delivered,4114,Air,4.6,461.84,Business,None,3
+SHP00788,Philadelphia,Denver,2025-04-20,2025-04-25,Delivered,2920,Ground,16.19,257.6,Business,None,5
+SHP00789,Philadelphia,Denver,2025-03-27,2025-04-03,Delivered,3247,Freight,13.2,197.21,Retail,None,7
+SHP00790,Atlanta,San Jose,2025-04-30,2025-05-06,Delivered,3658,Ground,6.95,278.98,Retail,None,6
+SHP00791,Houston,Los Angeles,2025-05-07,2025-05-09,Delivered,2601,Air,5.81,308.5,Retail,None,2
+SHP00792,Austin,Denver,2025-09-12,2025-09-16,In Transit,1548,Air,7.0,180.8,Retail,Operational,4
+SHP00793,Dallas,Chicago,2025-07-02,2025-07-06,Delivered,1665,Freight,5.74,92.53,Business,None,4
+SHP00794,Chicago,San Diego,2025-01-16,2025-01-22,Delivered,3446,Ground,7.2,272.83,Retail,None,6
+SHP00795,Minneapolis,Atlanta,2025-03-03,2025-03-06,Delivered,1798,Ground,4.41,144.83,Business,None,3
+SHP00796,San Diego,Los Angeles,2025-06-07,2025-06-08,Delivered,225,Ground,12.53,37.35,Business,None,1
+SHP00797,Phoenix,Philadelphia,2025-09-25,2025-10-04,Delayed,3884,Ground,11.76,294.14,Retail,Customs,9
+SHP00798,Houston,Jacksonville,2025-02-04,2025-02-07,Delivered,1653,Ground,12.1,151.07,Business,None,3
+SHP00799,Philadelphia,Phoenix,2025-09-24,2025-10-01,Delivered,3518,Freight,8.56,211.09,Retail,None,7
+SHP00800,Los Angeles,Atlanta,2025-03-05,2025-03-12,Delivered,3985,Ground,7.76,286.83,Business,None,7
+SHP00801,Portland,Phoenix,2025-02-19,2025-02-26,Delayed,1878,Ground,30.74,163.76,Retail,Operational,7
+SHP00802,Austin,Boston,2025-09-12,2025-09-17,Delivered,3240,Ground,9.56,242.86,Business,None,5
+SHP00803,Houston,Jacksonville,2025-05-29,2025-06-01,Delivered,1471,Ground,26.42,162.68,Business,None,3
+SHP00804,Boston,Houston,2025-11-21,2025-11-26,Delivered,3190,Ground,3.87,247.2,Retail,None,5
+SHP00805,Philadelphia,Boston,2025-10-31,2025-11-01,In Transit,466,Air,14.89,105.99,Business,None,1
+SHP00806,Miami,Austin,2025-10-03,2025-10-07,Delivered,2273,Ground,4.83,173.79,Business,None,4
+SHP00807,Philadelphia,Atlanta,2025-12-23,2025-12-24,Delivered,1346,Air,5.63,167.68,Business,None,1
+SHP00808,Minneapolis,Philadelphia,2025-06-21,2025-06-24,Delivered,1747,Ground,6.36,140.24,Retail,None,3
+SHP00809,Los Angeles,Denver,2025-07-20,2025-07-23,Delivered,1673,Ground,6.03,145.98,Retail,None,3
+SHP00810,Boston,Detroit,2025-11-20,2025-11-23,Delivered,1227,Freight,6.05,96.37,Business,None,3
+SHP00811,Austin,Jacksonville,2025-02-04,2025-02-07,Delayed,1864,Air,25.4,274.13,Government,Weather,3
+SHP00812,San Diego,Austin,2025-08-04,2025-08-10,Delayed,2125,Ground,9.38,202.13,Retail,Operational,6
+SHP00813,Minneapolis,Seattle,2025-03-06,2025-03-10,Delivered,2503,Ground,10.93,200.52,Retail,None,4
+SHP00814,Seattle,Austin,2025-01-08,2025-01-13,Delivered,3155,Ground,6.12,233.33,Retail,None,5
+SHP00815,Jacksonville,Atlanta,2025-10-28,2025-10-29,In Transit,518,Ground,18.7,92.24,Business,None,1
+SHP00816,Phoenix,Boston,2025-12-09,2025-12-16,Delivered,4713,Ground,12.2,326.88,Retail,None,7
+SHP00817,Philadelphia,Boston,2025-11-28,2025-11-29,Delivered,466,Ground,6.94,61.47,Business,None,1
+SHP00818,Houston,Austin,2025-03-17,2025-03-18,Delivered,296,Air,2.35,51.73,Business,None,1
+SHP00819,Minneapolis,Boston,2025-06-23,2025-06-25,Delivered,2051,Air,10.85,279.93,Government,None,2
+SHP00820,Portland,Houston,2025-02-16,2025-02-22,Delivered,3483,Ground,14.72,278.24,Retail,None,6
+SHP00821,New York,Seattle,2025-01-15,2025-01-24,Delayed,4827,Ground,3.93,350.01,Business,Weather,9
+SHP00822,Portland,Minneapolis,2025-12-27,2026-01-01,Delivered,2912,Ground,7.02,230.09,Business,None,5
+SHP00823,Miami,Los Angeles,2025-05-27,2025-06-03,Delivered,4271,Ground,14.25,311.29,Retail,None,7
+SHP00824,Jacksonville,Denver,2025-01-26,2025-01-28,Delivered,2749,Air,2.37,329.18,Business,None,2
+SHP00825,Boston,Houston,2025-11-04,2025-11-09,Delivered,2978,Ground,5.2,208.13,Business,None,5
+SHP00826,New York,Atlanta,2025-04-03,2025-04-05,Delivered,1264,Ground,12.43,121.41,Business,None,2
+SHP00827,Denver,Portland,2025-08-20,2025-08-23,Delivered,1775,Ground,23.09,166.14,Business,None,3
+SHP00828,Philadelphia,Denver,2025-01-21,2025-01-29,Delayed,2952,Freight,57.85,199.41,Retail,Weather,8
+SHP00829,Phoenix,Boston,2025-11-03,2025-11-10,Delivered,4258,Ground,47.7,367.38,Business,None,7
+SHP00830,Austin,Chicago,2025-02-07,2025-02-09,Delivered,1940,Air,10.2,252.38,Retail,None,2
+SHP00831,Houston,San Diego,2025-10-03,2025-10-05,Delivered,2400,Air,5.98,280.69,Business,None,2
+SHP00832,Seattle,Atlanta,2025-06-06,2025-06-13,In Transit,4110,Ground,19.78,308.04,Retail,None,7
+SHP00833,Austin,San Jose,2025-06-28,2025-07-05,Delivered,2728,Freight,5.69,167.88,Government,None,7
+SHP00834,Chicago,Houston,2025-05-12,2025-05-15,Delivered,1872,Ground,4.72,152.78,Retail,None,3
+SHP00835,New York,Detroit,2025-11-07,2025-11-08,Delivered,979,Air,6.96,140.16,Retail,None,1
+SHP00836,Philadelphia,Los Angeles,2025-12-14,2025-12-25,Delayed,4547,Ground,6.26,332.44,Government,Operational,11
+SHP00837,Detroit,Miami,2025-01-28,2025-02-01,Delivered,2321,Ground,12.82,182.7,Business,None,4
+SHP00838,San Jose,Seattle,2025-09-17,2025-09-19,Delivered,1284,Ground,5.41,136.61,Retail,None,2
+SHP00839,Phoenix,Houston,2025-03-17,2025-03-19,Delivered,1935,Air,9.7,243.68,Retail,None,2
+SHP00840,San Jose,Austin,2025-03-08,2025-03-14,Delivered,2679,Freight,35.01,175.44,Business,None,6
+SHP00841,Jacksonville,San Antonio,2025-12-08,2025-12-11,Delivered,1875,Ground,10.01,156.17,Business,None,3
+SHP00842,Los Angeles,Jacksonville,2025-07-13,2025-07-16,Delivered,4253,Air,32.76,550.78,Government,None,3
+SHP00843,Seattle,San Jose,2025-06-11,2025-06-15,Delivered,1451,Freight,25.07,109.16,Retail,None,4
+SHP00844,San Diego,San Antonio,2025-12-13,2025-12-15,Delivered,1958,Air,14.93,284.79,Business,None,2
+SHP00845,Los Angeles,Seattle,2025-12-27,2026-01-01,Delivered,1868,Freight,6.68,104.59,Business,None,5
+SHP00846,Portland,San Antonio,2025-09-14,2025-09-24,Delayed,3306,Freight,21.86,207.04,Retail,Customs,10
+SHP00847,New York,Miami,2025-03-13,2025-03-16,Delivered,1898,Ground,7.3,140.8,Business,None,3
+SHP00848,Phoenix,San Jose,2025-03-28,2025-03-30,Delivered,1090,Ground,9.01,94.34,Retail,None,2
+SHP00849,Dallas,San Jose,2025-09-19,2025-09-24,Delivered,2630,Ground,11.95,230.21,Retail,None,5
+SHP00850,Miami,Houston,2025-08-02,2025-08-07,In Transit,1700,Freight,8.98,114.86,Retail,Operational,5
+SHP00851,Dallas,Portland,2025-06-02,2025-06-07,Delivered,2917,Ground,4.89,222.95,Business,None,5
+SHP00852,Austin,Houston,2025-07-29,2025-07-31,In Transit,263,Ground,2.46,25.0,Retail,Operational,2
+SHP00853,Boston,San Antonio,2025-03-02,2025-03-11,Delayed,3221,Freight,20.39,195.75,Retail,Operational,9
+SHP00854,Philadelphia,New York,2025-09-25,2025-09-28,Delayed,160,Freight,14.66,58.39,Retail,Weather,3
+SHP00855,Chicago,Jacksonville,2025-09-19,2025-09-22,Delivered,1659,Ground,2.09,136.52,Business,None,3
+SHP00856,Miami,Seattle,2025-08-06,2025-08-16,Delayed,5700,Ground,4.78,404.74,Business,Customs,10
+SHP00857,Phoenix,San Jose,2025-10-10,2025-10-13,Delivered,1140,Freight,10.51,89.03,Government,None,3
+SHP00858,Jacksonville,Boston,2025-05-16,2025-05-20,Delivered,2027,Ground,13.15,173.14,Business,None,4
+SHP00859,Detroit,Seattle,2025-12-28,2026-01-04,Delivered,3945,Freight,2.48,212.3,Business,None,7
+SHP00860,Denver,Dallas,2025-04-03,2025-04-06,Delivered,1301,Ground,8.37,109.92,Business,None,3
+SHP00861,Austin,Dallas,2025-04-19,2025-04-20,Delivered,338,Ground,14.28,83.6,Retail,None,1
+SHP00862,Dallas,Boston,2025-08-29,2025-09-03,In Transit,3087,Ground,6.69,238.32,Business,None,5
+SHP00863,Los Angeles,San Jose,2025-12-21,2025-12-22,Delivered,541,Ground,11.22,47.55,Business,None,1
+SHP00864,Jacksonville,San Jose,2025-05-22,2025-05-29,Delivered,4264,Ground,5.96,318.82,Business,None,7
+SHP00865,Chicago,San Diego,2025-10-18,2025-10-24,Delivered,3307,Ground,19.55,280.93,Retail,None,6
+SHP00866,Chicago,Atlanta,2025-08-25,2025-08-28,Delayed,1131,Ground,4.58,87.01,Business,Operational,3
+SHP00867,New York,Miami,2025-12-06,2025-12-09,Delivered,1856,Ground,3.42,140.17,Business,None,3
+SHP00868,San Diego,Phoenix,2025-11-08,2025-11-09,Delivered,619,Ground,9.25,86.56,Business,None,1
+SHP00869,San Diego,Houston,2025-06-26,2025-06-30,In Transit,2563,Ground,2.67,193.17,Retail,None,4
+SHP00870,Austin,Detroit,2025-05-21,2025-05-23,Delivered,2201,Air,1.51,254.62,Business,None,2
+SHP00871,Dallas,Minneapolis,2025-07-08,2025-07-09,Delivered,1784,Air,22.67,246.05,Business,None,1
+SHP00872,Phoenix,Houston,2025-02-18,2025-02-20,Delivered,1893,Air,3.91,241.67,Business,None,2
+SHP00873,Denver,San Antonio,2025-10-29,2025-11-01,Delivered,1672,Ground,2.9,130.2,Government,None,3
+SHP00874,Chicago,San Jose,2025-07-09,2025-07-11,Delivered,3484,Air,4.53,376.09,Retail,None,2
+SHP00875,Phoenix,Detroit,2025-05-16,2025-05-18,Delivered,2929,Air,4.36,322.92,Government,None,2
+SHP00876,Phoenix,Minneapolis,2025-02-12,2025-02-18,Delivered,2554,Freight,8.0,148.27,Retail,None,6
+SHP00877,Minneapolis,Houston,2025-12-19,2025-12-24,Delivered,2076,Freight,3.56,113.28,Business,None,5
+SHP00878,Denver,San Jose,2025-03-31,2025-04-03,Delivered,1854,Ground,13.78,147.99,Retail,None,3
+SHP00879,Houston,New York,2025-10-22,2025-10-29,Delivered,2938,Freight,15.63,209.98,Business,None,7
+SHP00880,Seattle,Detroit,2025-12-07,2025-12-10,Delivered,3871,Air,3.05,448.88,Retail,None,3
+SHP00881,San Jose,Phoenix,2025-09-02,2025-09-04,Delivered,1189,Ground,5.34,71.87,Business,None,2
+SHP00882,Detroit,Boston,2025-07-11,2025-07-13,Delivered,1244,Ground,5.79,103.35,Business,None,2
+SHP00883,San Diego,Miami,2025-11-14,2025-11-21,Delivered,4447,Ground,7.84,326.51,Government,None,7
+SHP00884,San Diego,Chicago,2025-04-16,2025-04-21,Delivered,3210,Ground,22.65,245.0,Business,None,5
+SHP00885,San Antonio,Jacksonville,2025-12-29,2026-01-02,Delivered,2066,Ground,23.79,192.83,Retail,None,4
+SHP00886,San Diego,Los Angeles,2025-11-06,2025-11-07,Delivered,198,Ground,75.49,102.1,Business,None,1
+SHP00887,Denver,New York,2025-08-21,2025-08-26,Delivered,3218,Ground,1.31,248.69,Business,None,5
+SHP00888,Minneapolis,Miami,2025-09-22,2025-09-24,Delivered,3095,Air,4.11,376.42,Retail,None,2
+SHP00889,Philadelphia,Atlanta,2025-12-10,2025-12-11,Delivered,1320,Air,42.18,287.02,Retail,None,1
+SHP00890,New York,Phoenix,2025-02-06,2025-02-09,Delivered,4216,Air,1.95,456.12,Retail,None,3
+SHP00891,Boston,Chicago,2025-11-01,2025-11-02,Delivered,1691,Air,41.37,280.47,Business,None,1
+SHP00892,New York,San Antonio,2025-02-10,2025-02-15,Delivered,2968,Ground,10.23,238.44,Business,None,5
+SHP00893,Miami,Austin,2025-01-17,2025-01-19,Delivered,2273,Air,10.55,300.0,Retail,None,2
+SHP00894,New York,San Jose,2025-12-10,2025-12-17,Delivered,4516,Freight,3.04,262.28,Retail,None,7
+SHP00895,Boston,Dallas,2025-10-04,2025-10-09,Delivered,2697,Ground,6.15,219.35,Business,None,5
+SHP00896,Los Angeles,Denver,2025-11-03,2025-11-04,Delivered,1498,Air,39.86,288.97,Government,None,1
+SHP00897,Denver,Seattle,2025-02-28,2025-03-03,Delivered,1941,Ground,8.67,160.69,Retail,None,3
+SHP00898,San Diego,Los Angeles,2025-07-02,2025-07-03,Delivered,211,Air,6.19,50.09,Government,None,1
+SHP00899,San Diego,Chicago,2025-02-10,2025-02-16,Delivered,3498,Ground,12.74,253.01,Retail,None,6
+SHP00900,Minneapolis,San Antonio,2025-02-08,2025-02-12,Delivered,2060,Ground,7.66,161.46,Retail,None,4
+SHP00901,San Antonio,Detroit,2025-07-11,2025-07-13,Delivered,2334,Air,12.1,294.37,Business,None,2
+SHP00902,Minneapolis,Chicago,2025-09-24,2025-09-25,Delivered,601,Air,4.38,79.02,Business,None,1
+SHP00903,Philadelphia,San Jose,2025-05-27,2025-06-03,Delivered,4635,Ground,8.45,340.71,Retail,None,7
+SHP00904,Philadelphia,San Antonio,2025-11-29,2025-12-01,Delivered,2936,Air,5.23,331.89,Business,None,2
+SHP00905,Chicago,Dallas,2025-05-07,2025-05-08,In Transit,1365,Air,1.95,180.46,Business,None,1
+SHP00906,San Antonio,Miami,2025-02-15,2025-02-18,In Transit,2069,Air,13.59,276.18,Business,Customs,3
+SHP00907,Minneapolis,Austin,2025-02-14,2025-02-17,Delivered,1853,Ground,3.16,139.6,Business,None,3
+SHP00908,San Diego,San Antonio,2025-01-01,2025-01-04,Delivered,1922,Ground,7.85,158.17,Government,None,3
+SHP00909,San Jose,Denver,2025-06-17,2025-06-21,Delayed,1744,Ground,19.83,146.11,Retail,Weather,4
+SHP00910,Portland,Minneapolis,2025-04-18,2025-04-22,Delivered,2509,Ground,2.53,176.86,Business,None,4
+SHP00911,Boston,Houston,2025-01-19,2025-01-21,Delivered,3190,Air,15.09,388.13,Business,None,2
+SHP00912,Boston,Philadelphia,2025-11-28,2025-11-29,Delivered,550,Air,6.99,88.87,Retail,None,1
+SHP00913,New York,San Jose,2025-03-13,2025-03-20,Delivered,4866,Freight,3.97,273.3,Retail,None,7
+SHP00914,Portland,San Antonio,2025-04-19,2025-04-25,Delivered,3583,Ground,50.37,325.87,Government,None,6
+SHP00915,San Antonio,Seattle,2025-09-25,2025-10-02,Delivered,3341,Freight,9.02,181.02,Retail,None,7
+SHP00916,Houston,Denver,2025-08-28,2025-08-31,In Transit,1666,Ground,5.57,134.56,Business,None,3
+SHP00917,Philadelphia,Houston,2025-10-28,2025-11-02,Delivered,2797,Ground,4.65,201.42,Business,None,5
+SHP00918,New York,San Diego,2025-03-31,2025-04-07,Delivered,4329,Ground,19.09,293.28,Government,None,7
+SHP00919,Phoenix,New York,2025-04-13,2025-04-20,Delivered,4427,Ground,5.36,359.91,Retail,None,7
+SHP00920,New York,Houston,2025-09-07,2025-09-11,Delivered,2420,Ground,17.17,192.3,Retail,None,4
+SHP00921,Houston,Chicago,2025-01-08,2025-01-11,Delivered,1761,Ground,9.01,137.54,Business,None,3
+SHP00922,Los Angeles,Dallas,2025-06-02,2025-06-04,In Transit,2126,Air,23.31,284.39,Retail,None,2
+SHP00923,San Jose,San Diego,2025-12-13,2025-12-16,Delayed,826,Ground,3.72,63.31,Retail,Weather,3
+SHP00924,Phoenix,New York,2025-06-23,2025-06-30,Delivered,4140,Ground,4.19,299.7,Business,None,7
+SHP00925,San Jose,Philadelphia,2025-12-09,2025-12-16,Delivered,4933,Freight,7.11,294.14,Business,None,7
+SHP00926,New York,Dallas,2025-06-07,2025-06-11,Delivered,2523,Ground,7.63,194.15,Business,None,4
+SHP00927,Philadelphia,San Antonio,2025-08-03,2025-08-08,Delivered,2767,Ground,6.68,207.96,Business,None,5
+SHP00928,Seattle,Houston,2025-06-26,2025-06-28,Delivered,3227,Air,84.5,580.72,Business,None,2
+SHP00929,Boston,Seattle,2025-06-24,2025-07-01,Delivered,4550,Ground,52.13,385.88,Business,None,7
+SHP00930,Houston,Miami,2025-12-06,2025-12-10,Delivered,1996,Ground,11.64,166.11,Retail,None,4
+SHP00931,Seattle,Los Angeles,2025-12-04,2025-12-08,In Transit,1769,Freight,12.86,107.5,Business,None,4
+SHP00932,Portland,Phoenix,2025-05-26,2025-05-30,Delivered,2035,Ground,7.38,183.2,Business,None,4
+SHP00933,Boston,Jacksonville,2025-11-20,2025-11-24,In Transit,2064,Ground,3.7,172.74,Retail,None,4
+SHP00934,San Diego,Philadelphia,2025-06-10,2025-06-18,Delayed,4357,Ground,7.73,319.49,Retail,Customs,8
+SHP00935,Phoenix,San Diego,2025-05-07,2025-05-08,Delivered,581,Ground,17.38,72.31,Retail,None,1
+SHP00936,Boston,Detroit,2025-03-23,2025-03-25,Delivered,1057,Ground,27.38,122.09,Business,None,2
+SHP00937,Houston,Chicago,2025-05-27,2025-05-30,Delivered,1631,Ground,21.04,151.6,Retail,None,3
+SHP00938,Jacksonville,Chicago,2025-08-27,2025-08-31,Delivered,1477,Freight,2.5,75.49,Business,None,4
+SHP00939,Seattle,Philadelphia,2025-03-25,2025-03-28,Delivered,4565,Air,7.06,537.96,Retail,None,3
+SHP00940,Los Angeles,Jacksonville,2025-04-23,2025-04-30,Delivered,3989,Freight,2.59,222.03,Business,None,7
+SHP00941,Minneapolis,Los Angeles,2025-08-13,2025-08-15,Delivered,2906,Air,24.37,410.12,Retail,None,2
+SHP00942,Minneapolis,Philadelphia,2025-11-28,2025-12-01,Delivered,1867,Ground,6.36,155.29,Business,None,3
+SHP00943,Houston,Miami,2025-08-31,2025-09-06,Delayed,1771,Ground,8.67,116.45,Retail,Operational,6
+SHP00944,Houston,Chicago,2025-05-23,2025-05-26,Delivered,1848,Ground,13.57,142.93,Business,None,3
+SHP00945,Austin,Los Angeles,2025-02-10,2025-02-16,In Transit,2444,Freight,94.75,201.61,Business,None,6
+SHP00946,Phoenix,Portland,2025-09-15,2025-09-16,Delivered,1705,Air,11.34,210.83,Business,None,1
+SHP00947,Portland,San Diego,2025-10-12,2025-10-13,Delivered,1652,Air,7.37,191.5,Retail,None,1
+SHP00948,Austin,Jacksonville,2025-04-15,2025-04-18,Delivered,1896,Ground,3.14,151.04,Government,None,3
+SHP00949,San Jose,Houston,2025-07-21,2025-07-26,Delivered,2967,Ground,31.18,253.5,Retail,None,5
+SHP00950,San Diego,Phoenix,2025-11-03,2025-11-04,Delivered,585,Ground,7.73,73.72,Business,None,1
+SHP00951,Philadelphia,Seattle,2025-11-27,2025-11-30,Delivered,4342,Air,36.91,572.06,Business,None,3
+SHP00952,Philadelphia,Boston,2025-09-23,2025-09-24,Delivered,500,Air,23.1,121.56,Government,None,1
+SHP00953,San Diego,Atlanta,2025-07-29,2025-07-31,Delivered,3310,Air,6.09,411.13,Business,None,2
+SHP00954,Boston,San Jose,2025-02-20,2025-02-23,Delivered,4804,Air,2.76,543.13,Retail,None,3
+SHP00955,Denver,Atlanta,2025-04-28,2025-05-02,Delivered,2339,Ground,11.38,187.88,Government,None,4
+SHP00956,Austin,Jacksonville,2025-07-20,2025-07-23,In Transit,1787,Ground,5.35,133.23,Retail,None,3
+SHP00957,Jacksonville,Miami,2025-02-08,2025-02-10,Delivered,657,Freight,9.33,43.45,Business,None,2
+SHP00958,Seattle,Atlanta,2025-01-28,2025-02-04,Delivered,4428,Ground,22.01,353.96,Business,None,7
+SHP00959,San Diego,Jacksonville,2025-09-16,2025-09-19,Delivered,3983,Air,2.21,459.0,Business,None,3
+SHP00960,Detroit,San Diego,2025-03-25,2025-04-01,Delivered,3927,Ground,11.3,315.58,Retail,None,7
+SHP00961,New York,Portland,2025-06-04,2025-06-07,Delivered,4423,Air,17.21,539.73,Business,None,3
+SHP00962,Boston,Chicago,2025-04-27,2025-04-28,Delivered,1576,Air,17.94,223.55,Business,None,1
+SHP00963,San Diego,Atlanta,2025-01-02,2025-01-08,Delivered,3731,Ground,2.83,278.52,Business,None,6
+SHP00964,Austin,Seattle,2025-04-03,2025-04-05,Delivered,3265,Air,12.89,397.59,Business,None,2
+SHP00965,Jacksonville,Minneapolis,2025-06-15,2025-06-18,Delayed,2296,Air,25.1,333.59,Retail,Weather,3
+SHP00966,Jacksonville,San Diego,2025-12-16,2025-12-23,Delivered,3684,Freight,12.08,233.45,Retail,None,7
+SHP00967,Houston,Phoenix,2025-10-23,2025-10-27,Delivered,1959,Ground,8.18,156.82,Business,None,4
+SHP00968,Atlanta,Portland,2025-09-15,2025-09-22,Delivered,4417,Ground,23.78,367.36,Business,None,7
+SHP00969,Houston,San Diego,2025-03-22,2025-03-24,Delivered,2653,Air,5.0,327.78,Government,None,2
+SHP00970,Phoenix,Jacksonville,2025-09-25,2025-09-27,Delivered,3548,Air,2.46,404.3,Business,None,2
+SHP00971,Phoenix,New York,2025-08-23,2025-08-30,Delivered,4258,Freight,7.61,251.31,Retail,None,7
+SHP00972,San Diego,Portland,2025-11-17,2025-11-18,Delivered,1784,Air,14.22,245.47,Government,None,1
+SHP00973,San Jose,Philadelphia,2025-11-07,2025-11-14,Delivered,4810,Ground,21.83,370.72,Business,None,7
+SHP00974,Miami,Detroit,2025-10-28,2025-10-31,Delayed,2016,Air,14.17,289.69,Retail,Weather,3
+SHP00975,Dallas,San Diego,2025-12-23,2025-12-27,In Transit,2208,Ground,18.37,195.24,Government,None,4
+SHP00976,Minneapolis,San Antonio,2025-08-01,2025-08-03,Delivered,2081,Air,21.94,282.31,Business,None,2
+SHP00977,Denver,New York,2025-03-03,2025-03-09,Delivered,3378,Ground,6.76,241.16,Business,None,6
+SHP00978,San Diego,Atlanta,2025-02-18,2025-02-24,Delivered,3517,Ground,7.96,252.66,Business,None,6
+SHP00979,Dallas,Jacksonville,2025-05-07,2025-05-10,Delivered,1732,Ground,26.95,173.69,Business,None,3
+SHP00980,Austin,Philadelphia,2025-08-11,2025-08-16,Delivered,2733,Ground,3.23,200.94,Retail,None,5
+SHP00981,New York,Portland,2025-10-06,2025-10-13,Delivered,4747,Ground,13.0,358.7,Retail,None,7
+SHP00982,Denver,Los Angeles,2025-10-21,2025-10-24,Delivered,1652,Ground,4.91,144.96,Retail,None,3
+SHP00983,Phoenix,Denver,2025-10-11,2025-10-13,Delivered,1042,Ground,22.99,140.09,Business,None,2
+SHP00984,Denver,Houston,2025-10-04,2025-10-07,Delivered,1671,Ground,8.89,136.36,Business,None,3
+SHP00985,Houston,New York,2025-04-17,2025-04-19,Delivered,2866,Air,9.08,329.42,Retail,None,2
+SHP00986,New York,Detroit,2025-05-26,2025-05-27,Delivered,902,Air,39.23,228.08,Business,None,1
+SHP00987,Minneapolis,Seattle,2025-04-09,2025-04-13,Delivered,2507,Ground,3.62,172.7,Retail,None,4
+SHP00988,San Diego,Los Angeles,2025-03-14,2025-03-16,Delayed,218,Air,10.84,46.6,Business,Customs,2
+SHP00989,Boston,Dallas,2025-05-02,2025-05-07,Delivered,3131,Ground,7.74,259.17,Retail,None,5
+SHP00990,Boston,Los Angeles,2025-01-30,2025-02-07,Delayed,4444,Ground,14.19,348.43,Retail,Operational,8
+SHP00991,Dallas,New York,2025-07-07,2025-07-14,Delivered,2744,Freight,46.52,205.37,Business,None,7
+SHP00992,Dallas,Austin,2025-12-30,2025-12-31,Delivered,368,Freight,5.4,38.4,Business,None,1
+SHP00993,San Jose,Chicago,2025-12-20,2025-12-27,Delivered,3447,Freight,3.26,194.31,Business,None,7
+SHP00994,Portland,Houston,2025-10-15,2025-10-18,Delivered,3824,Air,4.54,431.08,Business,None,3
+SHP00995,Dallas,Detroit,2025-07-14,2025-07-19,Delayed,2005,Air,7.4,245.9,Retail,Operational,5
+SHP00996,Chicago,Philadelphia,2025-06-05,2025-06-08,Delivered,1328,Ground,9.53,117.12,Retail,None,3
+SHP00997,Portland,Chicago,2025-06-21,2025-06-23,Delivered,3493,Air,9.95,399.63,Retail,None,2
+SHP00998,Austin,Boston,2025-12-01,2025-12-03,Delivered,2965,Air,41.77,425.63,Government,None,2
+SHP00999,Philadelphia,Phoenix,2025-02-10,2025-02-16,Delivered,3693,Ground,35.91,287.46,Business,None,6
+SHP01000,Los Angeles,Portland,2025-03-04,2025-03-09,Delayed,1550,Ground,27.32,156.85,Business,Operational,5
